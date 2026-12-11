@@ -1,0 +1,7659 @@
+{
+  "dataset_name": "PTB 24.3 CosMx 6K -- AtoMx re-segmentation (v14) vs July segmentation (v10) -- PTB 24.3 - new segmentation (v14, 2026-12-07)",
+  "storage_key": "PTB 24.3 CosMx 6K -- AtoMx re-segmentation (v14) vs July segmentation (v10)",
+  "n_cells": 492060,
+  "n_celltypes": 10,
+  "cell_types": ["B cell", "Endothelial", "Epithelial", "Fibroblast", "Mast", "Mesothelial", "Myeloid", "Proliferating", "SMC/Pericyte", "T cell"],
+  "n_genes": 300,
+  "has_polygons": true,
+  "has_proteins": true,
+  "n_proteins": 5,
+  "score_cols": ["major_score", "subtype_score"],
+  "other_color": "#9A9A9A",
+  "bounds": {
+    "x_min": 4.2,
+    "x_max": 11783,
+    "y_min": -13218.1,
+    "y_max": 510.6
+  },
+  "celltype_col": "cell_type",
+  "schema": 2,
+  "payload_version": "20261210172345",
+  "annotations": {
+    "cell_type": {
+      "label": "Cell type (major -> subtype)",
+      "cell_types": ["Adventitial fibroblast (C7+/SCARA5+)", "Adventitial fibroblast (PI16+)", "Aerocyte capillary EC (HPGD+/EDNRB+, mild interferon)", "Alveolar fibroblast (TCF21+)", "ambiguous: Plasma cell (IGHG1+, low-RNA)", "Angiogenic tip-like EC (APLN+/COL4A1+, EndMT-leaning)", "AP-1 high recently activated T cells", "Arterial EC (GJA5+/DKK2+, mild interferon)", "AT1 (AGER+ RTKN2+)", "AT2 (NAPSA+, interferon/acute-phase inflammatory)", "AT2 (SFTPC+, NF-kB/AP-1 inflammatory stress)", "AT2 (SFTPC+)", "B cell (MS4A1+, naive/memory mixed)", "Basal (KRT5+ TP63+, activated MMP10+)", "cDC1", "cDC2", "Ciliated (FOXJ1+)", "early-response macrophages", "FABP4⁺ alveolar macrophages", "Fibroblast, IEG-high (mixed alveolar/adventitial)", "Fibrotic fibroblast (CTHRC1+, ECM remodelling)", "FOLR2⁺ resident macrophages", "General capillary EC (FCN3+/IL7R+)", "GZMB+ CD8 T cells", "GZMK+ CD8+ T cells", "Hobit+ CD8+ T cells", "Hypoxic inflammatory fibroblast (CA9+, hypoxia; check myeloid ambient)", "hypoxic SPP1+ macrophages", "Inflammatory fibroblast (CXCL9+, IFN-gamma)", "KRT5-/KRT17+ aberrant basaloid (CDH2+, possible fibroblast/myeloid doublet admixture)", "LAMP3+ DC", "Lymphatic EC (PROX1+/CCL21+)", "Lymphoid-stroma fibroblast (CXCL13+/CCL19+)", "Mast", "Mesothelial (MSLN+/UPK3B+)", "Naive/central-memory T cells", "NK/gamma-delta T cells", "pDC", "Plasma cell (FOSB+/PRDM1+, stress/AP-1)", "Plasma cell (IGHA1+/JCHAIN+, IgA)", "Plasma cell (IGHG3+/IGHG1+, IgG)", "Plasma cell (SDC1+/IRF4+, high-RNA UPR-active)", "Proliferating", "PTB antigen-activated T", "PTB CD30⁺ granuloma effector T", "PTB IL26⁺ Th17.1-like T", "PTB MAIT17-like T", "Secretory club/goblet (SCGB1A1+ MUC5B+)", "SMC/Pericyte", "SPP1⁺ macrophages", "Subpleural-like fibroblast (WT1+/HAS1+, IEG-high)", "T-CTL/NK/GD", "Tregs", "TREM2⁺ macrophages", "Type I IFN monocytes", "Type I IFN neutrophils", "Type II IFN macrophages", "Unresolved fibroblast (no distinct markers)", "Venous EC, pulmonary (ACKR1+, NF-kB/IL6 activated)", "Venous EC, systemic/bronchial (ACKR1+/COL15A1+)"],
+      "n_celltypes": 60,
+      "colors": {
+        "Adventitial fibroblast (C7+/SCARA5+)": "#0072B2",
+        "Adventitial fibroblast (PI16+)": "#E69F00",
+        "Aerocyte capillary EC (HPGD+/EDNRB+, mild interferon)": "#0072B2",
+        "Alveolar fibroblast (TCF21+)": "#56B4E9",
+        "ambiguous: Plasma cell (IGHG1+, low-RNA)": "#F0E442",
+        "Angiogenic tip-like EC (APLN+/COL4A1+, EndMT-leaning)": "#E69F00",
+        "AP-1 high recently activated T cells": "#0072B2",
+        "Arterial EC (GJA5+/DKK2+, mild interferon)": "#56B4E9",
+        "AT1 (AGER+ RTKN2+)": "#0072B2",
+        "AT2 (NAPSA+, interferon/acute-phase inflammatory)": "#E69F00",
+        "AT2 (SFTPC+, NF-kB/AP-1 inflammatory stress)": "#D55E00",
+        "AT2 (SFTPC+)": "#56B4E9",
+        "B cell (MS4A1+, naive/memory mixed)": "#0072B2",
+        "Basal (KRT5+ TP63+, activated MMP10+)": "#009E73",
+        "cDC1": "#AD002A",
+        "cDC2": "#00468B",
+        "Ciliated (FOXJ1+)": "#F0E442",
+        "early-response macrophages": "#FDC086",
+        "FABP4⁺ alveolar macrophages": "#0072B2",
+        "Fibroblast, IEG-high (mixed alveolar/adventitial)": "#D55E00",
+        "Fibrotic fibroblast (CTHRC1+, ECM remodelling)": "#009E73",
+        "FOLR2⁺ resident macrophages": "#E69F00",
+        "General capillary EC (FCN3+/IL7R+)": "#D55E00",
+        "GZMB+ CD8 T cells": "#E69F00",
+        "GZMK+ CD8+ T cells": "#56B4E9",
+        "Hobit+ CD8+ T cells": "#D55E00",
+        "Hypoxic inflammatory fibroblast (CA9+, hypoxia; check myeloid ambient)": "#F0E442",
+        "hypoxic SPP1+ macrophages": "#79AF97",
+        "Inflammatory fibroblast (CXCL9+, IFN-gamma)": "#CC79A7",
+        "KRT5-/KRT17+ aberrant basaloid (CDH2+, possible fibroblast/myeloid doublet admixture)": "#CC79A7",
+        "LAMP3+ DC": "#56B4E9",
+        "Lymphatic EC (PROX1+/CCL21+)": "#009E73",
+        "Lymphoid-stroma fibroblast (CXCL13+/CCL19+)": "#882255",
+        "Mast": "#888888",
+        "Mesothelial (MSLN+/UPK3B+)": "#F0E442",
+        "Naive/central-memory T cells": "#F0E442",
+        "NK/gamma-delta T cells": "#009E73",
+        "pDC": "#91D1C2",
+        "Plasma cell (FOSB+/PRDM1+, stress/AP-1)": "#E69F00",
+        "Plasma cell (IGHA1+/JCHAIN+, IgA)": "#56B4E9",
+        "Plasma cell (IGHG3+/IGHG1+, IgG)": "#D55E00",
+        "Plasma cell (SDC1+/IRF4+, high-RNA UPR-active)": "#009E73",
+        "Proliferating": "#6C6C6C",
+        "PTB antigen-activated T": "#00468B",
+        "PTB CD30⁺ granuloma effector T": "#CC79A7",
+        "PTB IL26⁺ Th17.1-like T": "#882255",
+        "PTB MAIT17-like T": "#AD002A",
+        "Secretory club/goblet (SCGB1A1+ MUC5B+)": "#882255",
+        "SMC/Pericyte": "#5F5F5F",
+        "SPP1⁺ macrophages": "#D55E00",
+        "Subpleural-like fibroblast (WT1+/HAS1+, IEG-high)": "#AD002A",
+        "T-CTL/NK/GD": "#FDC086",
+        "Tregs": "#79AF97",
+        "TREM2⁺ macrophages": "#009E73",
+        "Type I IFN monocytes": "#F0E442",
+        "Type I IFN neutrophils": "#CC79A7",
+        "Type II IFN macrophages": "#882255",
+        "Unresolved fibroblast (no distinct markers)": "#00468B",
+        "Venous EC, pulmonary (ACKR1+, NF-kB/IL6 activated)": "#F0E442",
+        "Venous EC, systemic/bronchial (ACKR1+/COL15A1+)": "#CC79A7",
+        "Myeloid": "#4A97C9",
+        "Epithelial": "#E7489A",
+        "Endothelial": "#48B27F",
+        "T cell": "#F34D37",
+        "Fibroblast": "#4CB062",
+        "B cell": "#F27F1C",
+        "Mesothelial": "#F0E442"
+      },
+      "parents": ["B cell", "Endothelial", "Epithelial", "Fibroblast", "Mast", "Mesothelial", "Myeloid", "Proliferating", "SMC/Pericyte", "T cell"],
+      "parent_of": [3, 3, 1, 3, 0, 1, 9, 1, 2, 2, 2, 2, 0, 2, 6, 6, 2, 6, 6, 3, 3, 6, 1, 9, 9, 9, 3, 6, 3, 2, 6, 1, 3, 4, 5, 9, 9, 6, 0, 0, 0, 0, 7, 9, 9, 9, 9, 2, 8, 6, 3, 9, 9, 6, 6, 6, 6, 3, 1, 1],
+      "n_parents": 10,
+      "parent_label": "Major type"
+    },
+    "major": {
+      "label": "Major type",
+      "cell_types": ["B cell", "Endothelial", "Epithelial", "Fibroblast", "Mast", "Mesothelial", "Myeloid", "Proliferating", "SMC/Pericyte", "T cell"],
+      "n_celltypes": 10,
+      "colors": {
+        "B cell": "#F27F1C",
+        "Endothelial": "#48B27F",
+        "Epithelial": "#E7489A",
+        "Fibroblast": "#4CB062",
+        "Mast": "#888888",
+        "Mesothelial": "#F0E442",
+        "Myeloid": "#4A97C9",
+        "Proliferating": "#6C6C6C",
+        "SMC/Pericyte": "#5F5F5F",
+        "T cell": "#F34D37"
+      }
+    },
+    "sample": {
+      "label": "Sample",
+      "cell_types": ["ptb243_v14"],
+      "n_celltypes": 1,
+      "colors": {
+        "ptb243_v14": "#0072B2"
+      }
+    }
+  },
+  "label_annotations": {
+    "AP-1 high recently activated T cells": {
+      "annotation": "transferred label",
+      "n_cells": 266,
+      "markers": [
+        {
+          "gene": "UBASH3A",
+          "lfc": 2.51,
+          "pct1": 0.12,
+          "pct2": 0.04
+        },
+        {
+          "gene": "IL7R",
+          "lfc": 2.4,
+          "pct1": 0.398,
+          "pct2": 0.138
+        },
+        {
+          "gene": "CD69",
+          "lfc": 2.22,
+          "pct1": 0.214,
+          "pct2": 0.079
+        },
+        {
+          "gene": "SAMD3",
+          "lfc": 2.16,
+          "pct1": 0.109,
+          "pct2": 0.037
+        },
+        {
+          "gene": "CD28",
+          "lfc": 2.05,
+          "pct1": 0.169,
+          "pct2": 0.073
+        },
+        {
+          "gene": "CD2",
+          "lfc": 2.03,
+          "pct1": 0.263,
+          "pct2": 0.109
+        },
+        {
+          "gene": "NR4A2",
+          "lfc": 2.01,
+          "pct1": 0.154,
+          "pct2": 0.089
+        },
+        {
+          "gene": "CD7",
+          "lfc": 1.98,
+          "pct1": 0.132,
+          "pct2": 0.062
+        },
+        {
+          "gene": "TNFAIP3",
+          "lfc": 1.98,
+          "pct1": 0.297,
+          "pct2": 0.164
+        },
+        {
+          "gene": "STAT4",
+          "lfc": 1.95,
+          "pct1": 0.154,
+          "pct2": 0.07
+        },
+        {
+          "gene": "RASGEF1B",
+          "lfc": 1.94,
+          "pct1": 0.128,
+          "pct2": 0.076
+        },
+        {
+          "gene": "RUNX3",
+          "lfc": 1.92,
+          "pct1": 0.214,
+          "pct2": 0.106
+        },
+        {
+          "gene": "TRBC1",
+          "lfc": 1.87,
+          "pct1": 0.308,
+          "pct2": 0.124
+        },
+        {
+          "gene": "NLRC3",
+          "lfc": 1.83,
+          "pct1": 0.117,
+          "pct2": 0.059
+        },
+        {
+          "gene": "TNFRSF25",
+          "lfc": 1.83,
+          "pct1": 0.139,
+          "pct2": 0.066
+        },
+        {
+          "gene": "CCL4",
+          "lfc": 1.82,
+          "pct1": 0.162,
+          "pct2": 0.091
+        },
+        {
+          "gene": "CD6",
+          "lfc": 1.81,
+          "pct1": 0.132,
+          "pct2": 0.057
+        },
+        {
+          "gene": "SAMSN1",
+          "lfc": 1.81,
+          "pct1": 0.139,
+          "pct2": 0.086
+        },
+        {
+          "gene": "ITK",
+          "lfc": 1.79,
+          "pct1": 0.15,
+          "pct2": 0.067
+        },
+        {
+          "gene": "RASGRP1",
+          "lfc": 1.76,
+          "pct1": 0.124,
+          "pct2": 0.078
+        }
+      ]
+    },
+    "AT1 (AGER+ RTKN2+)": {
+      "annotation": "transferred label",
+      "n_cells": 9232,
+      "markers": [
+        {
+          "gene": "AGER",
+          "lfc": 4.55,
+          "pct1": 0.771,
+          "pct2": 0.087
+        },
+        {
+          "gene": "CYP4B1",
+          "lfc": 4.4,
+          "pct1": 0.609,
+          "pct2": 0.062
+        },
+        {
+          "gene": "EMP2",
+          "lfc": 4.32,
+          "pct1": 0.712,
+          "pct2": 0.102
+        },
+        {
+          "gene": "RTKN2",
+          "lfc": 4.24,
+          "pct1": 0.385,
+          "pct2": 0.033
+        },
+        {
+          "gene": "COL4A3",
+          "lfc": 3.87,
+          "pct1": 0.33,
+          "pct2": 0.034
+        },
+        {
+          "gene": "NTM",
+          "lfc": 3.83,
+          "pct1": 0.41,
+          "pct2": 0.045
+        },
+        {
+          "gene": "CEACAM6",
+          "lfc": 3.8,
+          "pct1": 0.34,
+          "pct2": 0.04
+        },
+        {
+          "gene": "AQP4",
+          "lfc": 3.61,
+          "pct1": 0.582,
+          "pct2": 0.085
+        },
+        {
+          "gene": "LMO7",
+          "lfc": 3.4,
+          "pct1": 0.441,
+          "pct2": 0.07
+        },
+        {
+          "gene": "SLC1A1",
+          "lfc": 3.32,
+          "pct1": 0.333,
+          "pct2": 0.048
+        },
+        {
+          "gene": "KRT7",
+          "lfc": 3.16,
+          "pct1": 0.545,
+          "pct2": 0.094
+        },
+        {
+          "gene": "RAB11FIP1",
+          "lfc": 3.16,
+          "pct1": 0.409,
+          "pct2": 0.073
+        },
+        {
+          "gene": "CAV1",
+          "lfc": 3.13,
+          "pct1": 0.407,
+          "pct2": 0.068
+        },
+        {
+          "gene": "TNNC1",
+          "lfc": 3.09,
+          "pct1": 0.354,
+          "pct2": 0.058
+        },
+        {
+          "gene": "KRT19",
+          "lfc": 3.06,
+          "pct1": 0.381,
+          "pct2": 0.068
+        },
+        {
+          "gene": "PDGFA",
+          "lfc": 3,
+          "pct1": 0.378,
+          "pct2": 0.068
+        },
+        {
+          "gene": "MSLN",
+          "lfc": 2.98,
+          "pct1": 0.544,
+          "pct2": 0.101
+        },
+        {
+          "gene": "CADM1",
+          "lfc": 2.97,
+          "pct1": 0.517,
+          "pct2": 0.104
+        },
+        {
+          "gene": "TACSTD2",
+          "lfc": 2.88,
+          "pct1": 0.419,
+          "pct2": 0.083
+        },
+        {
+          "gene": "CD55",
+          "lfc": 2.85,
+          "pct1": 0.437,
+          "pct2": 0.102
+        }
+      ]
+    },
+    "AT2 (NAPSA+, interferon/acute-phase inflammatory)": {
+      "annotation": "transferred label",
+      "n_cells": 26704,
+      "markers": [
+        {
+          "gene": "LTF",
+          "lfc": 3.44,
+          "pct1": 0.547,
+          "pct2": 0.063
+        },
+        {
+          "gene": "SFTPD",
+          "lfc": 3.41,
+          "pct1": 0.847,
+          "pct2": 0.121
+        },
+        {
+          "gene": "NAPSA",
+          "lfc": 3.32,
+          "pct1": 0.885,
+          "pct2": 0.142
+        },
+        {
+          "gene": "C4BPA",
+          "lfc": 3.22,
+          "pct1": 0.569,
+          "pct2": 0.065
+        },
+        {
+          "gene": "MUC1",
+          "lfc": 3.07,
+          "pct1": 0.852,
+          "pct2": 0.143
+        },
+        {
+          "gene": "SCGB3A1",
+          "lfc": 3.03,
+          "pct1": 0.763,
+          "pct2": 0.133
+        },
+        {
+          "gene": "LRRK2",
+          "lfc": 3.02,
+          "pct1": 0.514,
+          "pct2": 0.073
+        },
+        {
+          "gene": "DMBT1",
+          "lfc": 3,
+          "pct1": 0.353,
+          "pct2": 0.044
+        },
+        {
+          "gene": "LAMP3",
+          "lfc": 2.97,
+          "pct1": 0.594,
+          "pct2": 0.077
+        },
+        {
+          "gene": "HP",
+          "lfc": 2.88,
+          "pct1": 0.214,
+          "pct2": 0.035
+        },
+        {
+          "gene": "SELENBP1",
+          "lfc": 2.87,
+          "pct1": 0.702,
+          "pct2": 0.113
+        },
+        {
+          "gene": "CXCL17",
+          "lfc": 2.85,
+          "pct1": 0.61,
+          "pct2": 0.086
+        },
+        {
+          "gene": "LPCAT1",
+          "lfc": 2.81,
+          "pct1": 0.714,
+          "pct2": 0.144
+        },
+        {
+          "gene": "SLPI",
+          "lfc": 2.79,
+          "pct1": 0.748,
+          "pct2": 0.104
+        },
+        {
+          "gene": "PIGR",
+          "lfc": 2.78,
+          "pct1": 0.536,
+          "pct2": 0.072
+        },
+        {
+          "gene": "DUOX1",
+          "lfc": 2.75,
+          "pct1": 0.572,
+          "pct2": 0.084
+        },
+        {
+          "gene": "DHCR24",
+          "lfc": 2.74,
+          "pct1": 0.642,
+          "pct2": 0.106
+        },
+        {
+          "gene": "SLC22A3",
+          "lfc": 2.72,
+          "pct1": 0.328,
+          "pct2": 0.04
+        },
+        {
+          "gene": "MSLN",
+          "lfc": 2.72,
+          "pct1": 0.63,
+          "pct2": 0.099
+        },
+        {
+          "gene": "TMPRSS2",
+          "lfc": 2.7,
+          "pct1": 0.452,
+          "pct2": 0.06
+        }
+      ]
+    },
+    "AT2 (SFTPC+)": {
+      "annotation": "transferred label",
+      "n_cells": 13271,
+      "markers": [
+        {
+          "gene": "SLPI",
+          "lfc": 3.22,
+          "pct1": 0.525,
+          "pct2": 0.109
+        },
+        {
+          "gene": "NAPSA",
+          "lfc": 3.12,
+          "pct1": 0.639,
+          "pct2": 0.148
+        },
+        {
+          "gene": "DMBT1",
+          "lfc": 3.04,
+          "pct1": 0.194,
+          "pct2": 0.048
+        },
+        {
+          "gene": "DUOX1",
+          "lfc": 2.95,
+          "pct1": 0.31,
+          "pct2": 0.09
+        },
+        {
+          "gene": "PIGR",
+          "lfc": 2.89,
+          "pct1": 0.284,
+          "pct2": 0.078
+        },
+        {
+          "gene": "SFTPD",
+          "lfc": 2.85,
+          "pct1": 0.471,
+          "pct2": 0.131
+        },
+        {
+          "gene": "LAMP3",
+          "lfc": 2.81,
+          "pct1": 0.282,
+          "pct2": 0.084
+        },
+        {
+          "gene": "SCGB3A1",
+          "lfc": 2.81,
+          "pct1": 0.591,
+          "pct2": 0.138
+        },
+        {
+          "gene": "HP",
+          "lfc": 2.73,
+          "pct1": 0.106,
+          "pct2": 0.038
+        },
+        {
+          "gene": "SELENBP1",
+          "lfc": 2.73,
+          "pct1": 0.374,
+          "pct2": 0.122
+        },
+        {
+          "gene": "MUC1",
+          "lfc": 2.72,
+          "pct1": 0.5,
+          "pct2": 0.152
+        },
+        {
+          "gene": "MLPH",
+          "lfc": 2.67,
+          "pct1": 0.28,
+          "pct2": 0.096
+        },
+        {
+          "gene": "AZGP1",
+          "lfc": 2.61,
+          "pct1": 0.119,
+          "pct2": 0.044
+        },
+        {
+          "gene": "NKX2-1",
+          "lfc": 2.61,
+          "pct1": 0.369,
+          "pct2": 0.126
+        },
+        {
+          "gene": "CXCL17",
+          "lfc": 2.57,
+          "pct1": 0.249,
+          "pct2": 0.095
+        },
+        {
+          "gene": "LRRK2",
+          "lfc": 2.53,
+          "pct1": 0.217,
+          "pct2": 0.081
+        },
+        {
+          "gene": "DHCR24",
+          "lfc": 2.51,
+          "pct1": 0.289,
+          "pct2": 0.115
+        },
+        {
+          "gene": "CACNA2D2",
+          "lfc": 2.47,
+          "pct1": 0.165,
+          "pct2": 0.064
+        },
+        {
+          "gene": "FASN",
+          "lfc": 2.41,
+          "pct1": 0.193,
+          "pct2": 0.082
+        },
+        {
+          "gene": "C4BPA",
+          "lfc": 2.39,
+          "pct1": 0.177,
+          "pct2": 0.074
+        }
+      ]
+    },
+    "AT2 (SFTPC+, NF-kB/AP-1 inflammatory stress)": {
+      "annotation": "transferred label",
+      "n_cells": 5962,
+      "markers": [
+        {
+          "gene": "DMBT1",
+          "lfc": 4,
+          "pct1": 0.492,
+          "pct2": 0.04
+        },
+        {
+          "gene": "FGG",
+          "lfc": 3.42,
+          "pct1": 0.253,
+          "pct2": 0.027
+        },
+        {
+          "gene": "LRRK2",
+          "lfc": 3.4,
+          "pct1": 0.595,
+          "pct2": 0.071
+        },
+        {
+          "gene": "NAPSA",
+          "lfc": 3.39,
+          "pct1": 0.941,
+          "pct2": 0.14
+        },
+        {
+          "gene": "LAMP3",
+          "lfc": 3.24,
+          "pct1": 0.661,
+          "pct2": 0.075
+        },
+        {
+          "gene": "PIGR",
+          "lfc": 3.14,
+          "pct1": 0.628,
+          "pct2": 0.069
+        },
+        {
+          "gene": "DUOX1",
+          "lfc": 3.13,
+          "pct1": 0.654,
+          "pct2": 0.082
+        },
+        {
+          "gene": "SFTPD",
+          "lfc": 3.08,
+          "pct1": 0.827,
+          "pct2": 0.122
+        },
+        {
+          "gene": "SELENBP1",
+          "lfc": 3.05,
+          "pct1": 0.763,
+          "pct2": 0.112
+        },
+        {
+          "gene": "MUC1",
+          "lfc": 3.05,
+          "pct1": 0.882,
+          "pct2": 0.143
+        },
+        {
+          "gene": "MLPH",
+          "lfc": 3.03,
+          "pct1": 0.639,
+          "pct2": 0.087
+        },
+        {
+          "gene": "SLPI",
+          "lfc": 3.02,
+          "pct1": 0.811,
+          "pct2": 0.102
+        },
+        {
+          "gene": "SCGB3A1",
+          "lfc": 2.93,
+          "pct1": 0.818,
+          "pct2": 0.132
+        },
+        {
+          "gene": "FASN",
+          "lfc": 2.9,
+          "pct1": 0.519,
+          "pct2": 0.074
+        },
+        {
+          "gene": "NKX2-1",
+          "lfc": 2.87,
+          "pct1": 0.743,
+          "pct2": 0.116
+        },
+        {
+          "gene": "CACNA2D2",
+          "lfc": 2.85,
+          "pct1": 0.457,
+          "pct2": 0.057
+        },
+        {
+          "gene": "HHIP",
+          "lfc": 2.83,
+          "pct1": 0.238,
+          "pct2": 0.025
+        },
+        {
+          "gene": "TMPRSS2",
+          "lfc": 2.82,
+          "pct1": 0.462,
+          "pct2": 0.06
+        },
+        {
+          "gene": "DHCR24",
+          "lfc": 2.81,
+          "pct1": 0.667,
+          "pct2": 0.106
+        },
+        {
+          "gene": "HP",
+          "lfc": 2.79,
+          "pct1": 0.235,
+          "pct2": 0.034
+        }
+      ]
+    },
+    "Adventitial fibroblast (C7+/SCARA5+)": {
+      "annotation": "transferred label",
+      "n_cells": 3141,
+      "markers": [
+        {
+          "gene": "C7",
+          "lfc": 3.12,
+          "pct1": 0.31,
+          "pct2": 0.093
+        },
+        {
+          "gene": "MGP",
+          "lfc": 2.76,
+          "pct1": 0.562,
+          "pct2": 0.232
+        },
+        {
+          "gene": "FBLN1",
+          "lfc": 2.48,
+          "pct1": 0.401,
+          "pct2": 0.179
+        },
+        {
+          "gene": "COL14A1",
+          "lfc": 2.48,
+          "pct1": 0.152,
+          "pct2": 0.065
+        },
+        {
+          "gene": "IGF1",
+          "lfc": 2.47,
+          "pct1": 0.16,
+          "pct2": 0.076
+        },
+        {
+          "gene": "CCDC80",
+          "lfc": 2.38,
+          "pct1": 0.357,
+          "pct2": 0.169
+        },
+        {
+          "gene": "PTGIS",
+          "lfc": 2.37,
+          "pct1": 0.177,
+          "pct2": 0.082
+        },
+        {
+          "gene": "SFRP2",
+          "lfc": 2.29,
+          "pct1": 0.32,
+          "pct2": 0.149
+        },
+        {
+          "gene": "MEG3",
+          "lfc": 2.14,
+          "pct1": 0.112,
+          "pct2": 0.057
+        },
+        {
+          "gene": "THBS2",
+          "lfc": 2.12,
+          "pct1": 0.308,
+          "pct2": 0.146
+        },
+        {
+          "gene": "MMP2",
+          "lfc": 2.11,
+          "pct1": 0.54,
+          "pct2": 0.276
+        },
+        {
+          "gene": "SPON2",
+          "lfc": 2.09,
+          "pct1": 0.157,
+          "pct2": 0.094
+        },
+        {
+          "gene": "DCN",
+          "lfc": 2.03,
+          "pct1": 0.607,
+          "pct2": 0.318
+        },
+        {
+          "gene": "COL16A1",
+          "lfc": 2.03,
+          "pct1": 0.142,
+          "pct2": 0.084
+        },
+        {
+          "gene": "NBL1",
+          "lfc": 1.98,
+          "pct1": 0.33,
+          "pct2": 0.186
+        },
+        {
+          "gene": "LUM",
+          "lfc": 1.95,
+          "pct1": 0.66,
+          "pct2": 0.332
+        },
+        {
+          "gene": "COL1A1",
+          "lfc": 1.92,
+          "pct1": 0.887,
+          "pct2": 0.44
+        },
+        {
+          "gene": "SPON1",
+          "lfc": 1.91,
+          "pct1": 0.129,
+          "pct2": 0.085
+        },
+        {
+          "gene": "COL3A1",
+          "lfc": 1.87,
+          "pct1": 0.687,
+          "pct2": 0.322
+        },
+        {
+          "gene": "MXRA8",
+          "lfc": 1.86,
+          "pct1": 0.203,
+          "pct2": 0.127
+        }
+      ]
+    },
+    "Adventitial fibroblast (PI16+)": {
+      "annotation": "transferred label",
+      "n_cells": 2994,
+      "markers": [
+        {
+          "gene": "COL1A2",
+          "lfc": 2.46,
+          "pct1": 0.958,
+          "pct2": 0.326
+        },
+        {
+          "gene": "COL1A1",
+          "lfc": 2.43,
+          "pct1": 0.986,
+          "pct2": 0.439
+        },
+        {
+          "gene": "THBS2",
+          "lfc": 2.42,
+          "pct1": 0.7,
+          "pct2": 0.141
+        },
+        {
+          "gene": "CDH11",
+          "lfc": 2.39,
+          "pct1": 0.513,
+          "pct2": 0.091
+        },
+        {
+          "gene": "COL5A1",
+          "lfc": 2.36,
+          "pct1": 0.513,
+          "pct2": 0.091
+        },
+        {
+          "gene": "COL3A1",
+          "lfc": 2.32,
+          "pct1": 0.954,
+          "pct2": 0.319
+        },
+        {
+          "gene": "COL14A1",
+          "lfc": 2.3,
+          "pct1": 0.38,
+          "pct2": 0.061
+        },
+        {
+          "gene": "MEG3",
+          "lfc": 2.3,
+          "pct1": 0.336,
+          "pct2": 0.054
+        },
+        {
+          "gene": "COL5A2",
+          "lfc": 2.23,
+          "pct1": 0.55,
+          "pct2": 0.107
+        },
+        {
+          "gene": "COL16A1",
+          "lfc": 2.19,
+          "pct1": 0.44,
+          "pct2": 0.08
+        },
+        {
+          "gene": "POSTN",
+          "lfc": 2.16,
+          "pct1": 0.816,
+          "pct2": 0.238
+        },
+        {
+          "gene": "SFRP4",
+          "lfc": 2.14,
+          "pct1": 0.267,
+          "pct2": 0.047
+        },
+        {
+          "gene": "LUM",
+          "lfc": 2.13,
+          "pct1": 0.923,
+          "pct2": 0.328
+        },
+        {
+          "gene": "COL6A3",
+          "lfc": 2.12,
+          "pct1": 0.841,
+          "pct2": 0.225
+        },
+        {
+          "gene": "VCAN",
+          "lfc": 2.11,
+          "pct1": 0.372,
+          "pct2": 0.07
+        },
+        {
+          "gene": "PTGIS",
+          "lfc": 2,
+          "pct1": 0.394,
+          "pct2": 0.079
+        },
+        {
+          "gene": "COL8A1",
+          "lfc": 1.97,
+          "pct1": 0.257,
+          "pct2": 0.047
+        },
+        {
+          "gene": "SFRP2",
+          "lfc": 1.97,
+          "pct1": 0.57,
+          "pct2": 0.146
+        },
+        {
+          "gene": "SPON1",
+          "lfc": 1.93,
+          "pct1": 0.409,
+          "pct2": 0.081
+        },
+        {
+          "gene": "THBS1",
+          "lfc": 1.91,
+          "pct1": 0.688,
+          "pct2": 0.212
+        }
+      ]
+    },
+    "Aerocyte capillary EC (HPGD+/EDNRB+, mild interferon)": {
+      "annotation": "transferred label",
+      "n_cells": 289,
+      "markers": [
+        {
+          "gene": "SOSTDC1",
+          "lfc": 4.53,
+          "pct1": 0.215,
+          "pct2": 0.018
+        },
+        {
+          "gene": "HPGD",
+          "lfc": 4.07,
+          "pct1": 0.211,
+          "pct2": 0.021
+        },
+        {
+          "gene": "EDNRB",
+          "lfc": 3.54,
+          "pct1": 0.294,
+          "pct2": 0.049
+        },
+        {
+          "gene": "CLDN5",
+          "lfc": 3.54,
+          "pct1": 0.54,
+          "pct2": 0.078
+        },
+        {
+          "gene": "TBX3",
+          "lfc": 3.45,
+          "pct1": 0.208,
+          "pct2": 0.035
+        },
+        {
+          "gene": "ACE",
+          "lfc": 3.24,
+          "pct1": 0.367,
+          "pct2": 0.08
+        },
+        {
+          "gene": "ADGRL2",
+          "lfc": 3.15,
+          "pct1": 0.242,
+          "pct2": 0.049
+        },
+        {
+          "gene": "VIPR1",
+          "lfc": 3.13,
+          "pct1": 0.149,
+          "pct2": 0.029
+        },
+        {
+          "gene": "CAVIN2",
+          "lfc": 3.02,
+          "pct1": 0.419,
+          "pct2": 0.098
+        },
+        {
+          "gene": "ADRB1",
+          "lfc": 2.94,
+          "pct1": 0.163,
+          "pct2": 0.046
+        },
+        {
+          "gene": "FOXF1",
+          "lfc": 2.87,
+          "pct1": 0.249,
+          "pct2": 0.054
+        },
+        {
+          "gene": "ESAM",
+          "lfc": 2.8,
+          "pct1": 0.294,
+          "pct2": 0.066
+        },
+        {
+          "gene": "CDH5",
+          "lfc": 2.8,
+          "pct1": 0.152,
+          "pct2": 0.034
+        },
+        {
+          "gene": "CLEC14A",
+          "lfc": 2.73,
+          "pct1": 0.232,
+          "pct2": 0.056
+        },
+        {
+          "gene": "LDB2",
+          "lfc": 2.67,
+          "pct1": 0.353,
+          "pct2": 0.089
+        },
+        {
+          "gene": "HECW2",
+          "lfc": 2.66,
+          "pct1": 0.149,
+          "pct2": 0.04
+        },
+        {
+          "gene": "EPAS1",
+          "lfc": 2.65,
+          "pct1": 0.595,
+          "pct2": 0.185
+        },
+        {
+          "gene": "ACVRL1",
+          "lfc": 2.63,
+          "pct1": 0.19,
+          "pct2": 0.047
+        },
+        {
+          "gene": "RAMP3",
+          "lfc": 2.6,
+          "pct1": 0.28,
+          "pct2": 0.064
+        },
+        {
+          "gene": "RAMP2",
+          "lfc": 2.6,
+          "pct1": 0.201,
+          "pct2": 0.046
+        }
+      ]
+    },
+    "Alveolar fibroblast (TCF21+)": {
+      "annotation": "transferred label",
+      "n_cells": 22787,
+      "markers": [
+        {
+          "gene": "SLIT2",
+          "lfc": 2.75,
+          "pct1": 0.129,
+          "pct2": 0.03
+        },
+        {
+          "gene": "PLEKHH2",
+          "lfc": 2.53,
+          "pct1": 0.148,
+          "pct2": 0.041
+        },
+        {
+          "gene": "FGFR4",
+          "lfc": 2.48,
+          "pct1": 0.1,
+          "pct2": 0.026
+        },
+        {
+          "gene": "FHL1",
+          "lfc": 2.46,
+          "pct1": 0.18,
+          "pct2": 0.052
+        },
+        {
+          "gene": "COL6A6",
+          "lfc": 2.42,
+          "pct1": 0.112,
+          "pct2": 0.031
+        },
+        {
+          "gene": "LTBP2",
+          "lfc": 2.33,
+          "pct1": 0.377,
+          "pct2": 0.132
+        },
+        {
+          "gene": "A2M",
+          "lfc": 2.31,
+          "pct1": 0.762,
+          "pct2": 0.356
+        },
+        {
+          "gene": "ADH1A",
+          "lfc": 2.3,
+          "pct1": 0.159,
+          "pct2": 0.045
+        },
+        {
+          "gene": "FBLN5",
+          "lfc": 2.25,
+          "pct1": 0.244,
+          "pct2": 0.082
+        },
+        {
+          "gene": "ITGA8",
+          "lfc": 2.23,
+          "pct1": 0.245,
+          "pct2": 0.087
+        },
+        {
+          "gene": "MFAP4",
+          "lfc": 2.15,
+          "pct1": 0.296,
+          "pct2": 0.109
+        },
+        {
+          "gene": "CDH11",
+          "lfc": 2.11,
+          "pct1": 0.268,
+          "pct2": 0.093
+        },
+        {
+          "gene": "PTGDS",
+          "lfc": 2.04,
+          "pct1": 0.508,
+          "pct2": 0.206
+        },
+        {
+          "gene": "C7",
+          "lfc": 1.99,
+          "pct1": 0.266,
+          "pct2": 0.093
+        },
+        {
+          "gene": "SLIT3",
+          "lfc": 1.96,
+          "pct1": 0.147,
+          "pct2": 0.053
+        },
+        {
+          "gene": "FBLN1",
+          "lfc": 1.95,
+          "pct1": 0.44,
+          "pct2": 0.176
+        },
+        {
+          "gene": "MACF1",
+          "lfc": 1.95,
+          "pct1": 0.181,
+          "pct2": 0.08
+        },
+        {
+          "gene": "DCN",
+          "lfc": 1.86,
+          "pct1": 0.694,
+          "pct2": 0.314
+        },
+        {
+          "gene": "PDGFRA",
+          "lfc": 1.86,
+          "pct1": 0.175,
+          "pct2": 0.071
+        },
+        {
+          "gene": "LUM",
+          "lfc": 1.84,
+          "pct1": 0.751,
+          "pct2": 0.327
+        }
+      ]
+    },
+    "Angiogenic tip-like EC (APLN+/COL4A1+, EndMT-leaning)": {
+      "annotation": "transferred label",
+      "n_cells": 5281,
+      "markers": [
+        {
+          "gene": "PLVAP",
+          "lfc": 3.77,
+          "pct1": 0.619,
+          "pct2": 0.064
+        },
+        {
+          "gene": "MCAM",
+          "lfc": 3.62,
+          "pct1": 0.451,
+          "pct2": 0.041
+        },
+        {
+          "gene": "INSR",
+          "lfc": 3.52,
+          "pct1": 0.522,
+          "pct2": 0.059
+        },
+        {
+          "gene": "CD34",
+          "lfc": 3.48,
+          "pct1": 0.48,
+          "pct2": 0.045
+        },
+        {
+          "gene": "COL4A1",
+          "lfc": 3.32,
+          "pct1": 0.78,
+          "pct2": 0.141
+        },
+        {
+          "gene": "VWF",
+          "lfc": 3.29,
+          "pct1": 0.678,
+          "pct2": 0.067
+        },
+        {
+          "gene": "COL15A1",
+          "lfc": 3.11,
+          "pct1": 0.31,
+          "pct2": 0.044
+        },
+        {
+          "gene": "HSPG2",
+          "lfc": 3.09,
+          "pct1": 0.792,
+          "pct2": 0.177
+        },
+        {
+          "gene": "NOTCH4",
+          "lfc": 3.07,
+          "pct1": 0.35,
+          "pct2": 0.039
+        },
+        {
+          "gene": "COL4A2",
+          "lfc": 3.06,
+          "pct1": 0.754,
+          "pct2": 0.155
+        },
+        {
+          "gene": "PODXL",
+          "lfc": 2.98,
+          "pct1": 0.257,
+          "pct2": 0.031
+        },
+        {
+          "gene": "APLNR",
+          "lfc": 2.96,
+          "pct1": 0.171,
+          "pct2": 0.019
+        },
+        {
+          "gene": "CDH5",
+          "lfc": 2.94,
+          "pct1": 0.258,
+          "pct2": 0.028
+        },
+        {
+          "gene": "RGS5",
+          "lfc": 2.91,
+          "pct1": 0.513,
+          "pct2": 0.073
+        },
+        {
+          "gene": "CD93",
+          "lfc": 2.91,
+          "pct1": 0.773,
+          "pct2": 0.132
+        },
+        {
+          "gene": "FLT1",
+          "lfc": 2.85,
+          "pct1": 0.285,
+          "pct2": 0.038
+        },
+        {
+          "gene": "PECAM1",
+          "lfc": 2.84,
+          "pct1": 0.699,
+          "pct2": 0.127
+        },
+        {
+          "gene": "CLEC14A",
+          "lfc": 2.83,
+          "pct1": 0.384,
+          "pct2": 0.048
+        },
+        {
+          "gene": "PDGFB",
+          "lfc": 2.82,
+          "pct1": 0.302,
+          "pct2": 0.048
+        },
+        {
+          "gene": "DIPK2B",
+          "lfc": 2.79,
+          "pct1": 0.22,
+          "pct2": 0.026
+        }
+      ]
+    },
+    "Arterial EC (GJA5+/DKK2+, mild interferon)": {
+      "annotation": "transferred label",
+      "n_cells": 5506,
+      "markers": [
+        {
+          "gene": "ENPP2",
+          "lfc": 4.07,
+          "pct1": 0.661,
+          "pct2": 0.086
+        },
+        {
+          "gene": "CLDN5",
+          "lfc": 3.89,
+          "pct1": 0.683,
+          "pct2": 0.063
+        },
+        {
+          "gene": "EFNB2",
+          "lfc": 3.54,
+          "pct1": 0.222,
+          "pct2": 0.018
+        },
+        {
+          "gene": "STC1",
+          "lfc": 3.37,
+          "pct1": 0.341,
+          "pct2": 0.039
+        },
+        {
+          "gene": "FLT1",
+          "lfc": 3.35,
+          "pct1": 0.356,
+          "pct2": 0.036
+        },
+        {
+          "gene": "CLEC14A",
+          "lfc": 3.33,
+          "pct1": 0.446,
+          "pct2": 0.047
+        },
+        {
+          "gene": "LDB2",
+          "lfc": 3.2,
+          "pct1": 0.617,
+          "pct2": 0.076
+        },
+        {
+          "gene": "NOTCH4",
+          "lfc": 3.16,
+          "pct1": 0.374,
+          "pct2": 0.039
+        },
+        {
+          "gene": "IGFBP3",
+          "lfc": 3.1,
+          "pct1": 0.344,
+          "pct2": 0.062
+        },
+        {
+          "gene": "CDH5",
+          "lfc": 3.09,
+          "pct1": 0.274,
+          "pct2": 0.028
+        },
+        {
+          "gene": "MCAM",
+          "lfc": 3.02,
+          "pct1": 0.381,
+          "pct2": 0.042
+        },
+        {
+          "gene": "VWF",
+          "lfc": 3,
+          "pct1": 0.638,
+          "pct2": 0.068
+        },
+        {
+          "gene": "RAPGEF5",
+          "lfc": 2.96,
+          "pct1": 0.115,
+          "pct2": 0.012
+        },
+        {
+          "gene": "CTNNAL1",
+          "lfc": 2.94,
+          "pct1": 0.268,
+          "pct2": 0.037
+        },
+        {
+          "gene": "MMRN2",
+          "lfc": 2.93,
+          "pct1": 0.356,
+          "pct2": 0.045
+        },
+        {
+          "gene": "CD93",
+          "lfc": 2.92,
+          "pct1": 0.766,
+          "pct2": 0.132
+        },
+        {
+          "gene": "ACE",
+          "lfc": 2.92,
+          "pct1": 0.444,
+          "pct2": 0.071
+        },
+        {
+          "gene": "NPR3",
+          "lfc": 2.88,
+          "pct1": 0.263,
+          "pct2": 0.037
+        },
+        {
+          "gene": "AQP1",
+          "lfc": 2.86,
+          "pct1": 0.712,
+          "pct2": 0.136
+        },
+        {
+          "gene": "DLL4",
+          "lfc": 2.83,
+          "pct1": 0.243,
+          "pct2": 0.033
+        }
+      ]
+    },
+    "B cell (MS4A1+, naive/memory mixed)": {
+      "annotation": "transferred label",
+      "n_cells": 12098,
+      "markers": [
+        {
+          "gene": "MS4A1",
+          "lfc": 4.88,
+          "pct1": 0.386,
+          "pct2": 0.023
+        },
+        {
+          "gene": "BLK",
+          "lfc": 4.35,
+          "pct1": 0.349,
+          "pct2": 0.028
+        },
+        {
+          "gene": "CD19",
+          "lfc": 3.81,
+          "pct1": 0.348,
+          "pct2": 0.043
+        },
+        {
+          "gene": "PAX5",
+          "lfc": 3.68,
+          "pct1": 0.171,
+          "pct2": 0.02
+        },
+        {
+          "gene": "TNFRSF13C",
+          "lfc": 3.64,
+          "pct1": 0.267,
+          "pct2": 0.035
+        },
+        {
+          "gene": "TNFRSF13B",
+          "lfc": 3.59,
+          "pct1": 0.171,
+          "pct2": 0.021
+        },
+        {
+          "gene": "CD22",
+          "lfc": 3.59,
+          "pct1": 0.202,
+          "pct2": 0.027
+        },
+        {
+          "gene": "CXCL13",
+          "lfc": 3.4,
+          "pct1": 0.151,
+          "pct2": 0.031
+        },
+        {
+          "gene": "BANK1",
+          "lfc": 3.4,
+          "pct1": 0.182,
+          "pct2": 0.026
+        },
+        {
+          "gene": "CD79B",
+          "lfc": 3.08,
+          "pct1": 0.23,
+          "pct2": 0.042
+        },
+        {
+          "gene": "FCRL2",
+          "lfc": 2.99,
+          "pct1": 0.154,
+          "pct2": 0.028
+        },
+        {
+          "gene": "CD79A",
+          "lfc": 2.64,
+          "pct1": 0.23,
+          "pct2": 0.053
+        },
+        {
+          "gene": "ADAM28",
+          "lfc": 2.57,
+          "pct1": 0.255,
+          "pct2": 0.074
+        },
+        {
+          "gene": "CD37",
+          "lfc": 2.49,
+          "pct1": 0.412,
+          "pct2": 0.138
+        },
+        {
+          "gene": "BCL11A",
+          "lfc": 2.46,
+          "pct1": 0.135,
+          "pct2": 0.039
+        },
+        {
+          "gene": "SELL",
+          "lfc": 2.44,
+          "pct1": 0.207,
+          "pct2": 0.058
+        },
+        {
+          "gene": "POU2F2",
+          "lfc": 2.34,
+          "pct1": 0.179,
+          "pct2": 0.05
+        },
+        {
+          "gene": "RASGRP2",
+          "lfc": 2.32,
+          "pct1": 0.121,
+          "pct2": 0.034
+        },
+        {
+          "gene": "FCRLA",
+          "lfc": 2.24,
+          "pct1": 0.11,
+          "pct2": 0.033
+        },
+        {
+          "gene": "BLNK",
+          "lfc": 2.21,
+          "pct1": 0.123,
+          "pct2": 0.04
+        }
+      ]
+    },
+    "Basal (KRT5+ TP63+, activated MMP10+)": {
+      "annotation": "transferred label",
+      "n_cells": 910,
+      "markers": [
+        {
+          "gene": "MMP1",
+          "lfc": 5.67,
+          "pct1": 0.302,
+          "pct2": 0.024
+        },
+        {
+          "gene": "KRT5",
+          "lfc": 5.59,
+          "pct1": 0.534,
+          "pct2": 0.02
+        },
+        {
+          "gene": "KRT17",
+          "lfc": 5.2,
+          "pct1": 0.649,
+          "pct2": 0.045
+        },
+        {
+          "gene": "KRT15",
+          "lfc": 4.88,
+          "pct1": 0.511,
+          "pct2": 0.025
+        },
+        {
+          "gene": "S100A2",
+          "lfc": 4.4,
+          "pct1": 0.546,
+          "pct2": 0.035
+        },
+        {
+          "gene": "SCGB1A1",
+          "lfc": 3.41,
+          "pct1": 0.281,
+          "pct2": 0.047
+        },
+        {
+          "gene": "COL7A1",
+          "lfc": 3.32,
+          "pct1": 0.352,
+          "pct2": 0.037
+        },
+        {
+          "gene": "CDH3",
+          "lfc": 3.26,
+          "pct1": 0.297,
+          "pct2": 0.034
+        },
+        {
+          "gene": "KRT19",
+          "lfc": 3.03,
+          "pct1": 0.478,
+          "pct2": 0.074
+        },
+        {
+          "gene": "SAA1",
+          "lfc": 2.81,
+          "pct1": 0.295,
+          "pct2": 0.036
+        },
+        {
+          "gene": "ITGB4",
+          "lfc": 2.8,
+          "pct1": 0.269,
+          "pct2": 0.037
+        },
+        {
+          "gene": "LAMB3",
+          "lfc": 2.8,
+          "pct1": 0.343,
+          "pct2": 0.059
+        },
+        {
+          "gene": "TACSTD2",
+          "lfc": 2.78,
+          "pct1": 0.496,
+          "pct2": 0.09
+        },
+        {
+          "gene": "CLDN1",
+          "lfc": 2.76,
+          "pct1": 0.323,
+          "pct2": 0.045
+        },
+        {
+          "gene": "LAMC2",
+          "lfc": 2.73,
+          "pct1": 0.188,
+          "pct2": 0.042
+        },
+        {
+          "gene": "COL17A1",
+          "lfc": 2.61,
+          "pct1": 0.131,
+          "pct2": 0.019
+        },
+        {
+          "gene": "KRT6A",
+          "lfc": 2.59,
+          "pct1": 0.277,
+          "pct2": 0.055
+        },
+        {
+          "gene": "PERP",
+          "lfc": 2.59,
+          "pct1": 0.356,
+          "pct2": 0.061
+        },
+        {
+          "gene": "FGFR3",
+          "lfc": 2.54,
+          "pct1": 0.268,
+          "pct2": 0.047
+        },
+        {
+          "gene": "AQP3",
+          "lfc": 2.41,
+          "pct1": 0.464,
+          "pct2": 0.097
+        }
+      ]
+    },
+    "Ciliated (FOXJ1+)": {
+      "annotation": "transferred label",
+      "n_cells": 5976,
+      "markers": [
+        {
+          "gene": "SAA1",
+          "lfc": 4.93,
+          "pct1": 0.348,
+          "pct2": 0.03
+        },
+        {
+          "gene": "TSPAN1",
+          "lfc": 4.29,
+          "pct1": 0.328,
+          "pct2": 0.026
+        },
+        {
+          "gene": "SCGB1A1",
+          "lfc": 4.16,
+          "pct1": 0.259,
+          "pct2": 0.043
+        },
+        {
+          "gene": "LCN2",
+          "lfc": 3.91,
+          "pct1": 0.344,
+          "pct2": 0.037
+        },
+        {
+          "gene": "FOXJ1",
+          "lfc": 3.4,
+          "pct1": 0.387,
+          "pct2": 0.052
+        },
+        {
+          "gene": "MUC4",
+          "lfc": 3.33,
+          "pct1": 0.268,
+          "pct2": 0.031
+        },
+        {
+          "gene": "PIP",
+          "lfc": 3.21,
+          "pct1": 0.208,
+          "pct2": 0.019
+        },
+        {
+          "gene": "CETN2",
+          "lfc": 3.18,
+          "pct1": 0.32,
+          "pct2": 0.044
+        },
+        {
+          "gene": "ELF3",
+          "lfc": 3.16,
+          "pct1": 0.429,
+          "pct2": 0.076
+        },
+        {
+          "gene": "CTXN1",
+          "lfc": 2.98,
+          "pct1": 0.299,
+          "pct2": 0.042
+        },
+        {
+          "gene": "TUBB4B",
+          "lfc": 2.97,
+          "pct1": 0.392,
+          "pct2": 0.087
+        },
+        {
+          "gene": "AGR2",
+          "lfc": 2.92,
+          "pct1": 0.358,
+          "pct2": 0.053
+        },
+        {
+          "gene": "PROM1",
+          "lfc": 2.82,
+          "pct1": 0.182,
+          "pct2": 0.021
+        },
+        {
+          "gene": "DNAH7",
+          "lfc": 2.73,
+          "pct1": 0.137,
+          "pct2": 0.018
+        },
+        {
+          "gene": "SLPI",
+          "lfc": 2.69,
+          "pct1": 0.546,
+          "pct2": 0.109
+        },
+        {
+          "gene": "SCGB3A1",
+          "lfc": 2.64,
+          "pct1": 0.535,
+          "pct2": 0.139
+        },
+        {
+          "gene": "PLPP2",
+          "lfc": 2.62,
+          "pct1": 0.137,
+          "pct2": 0.016
+        },
+        {
+          "gene": "PSCA",
+          "lfc": 2.61,
+          "pct1": 0.201,
+          "pct2": 0.03
+        },
+        {
+          "gene": "PIGR",
+          "lfc": 2.55,
+          "pct1": 0.401,
+          "pct2": 0.075
+        },
+        {
+          "gene": "BAIAP3",
+          "lfc": 2.47,
+          "pct1": 0.178,
+          "pct2": 0.023
+        }
+      ]
+    },
+    "FABP4⁺ alveolar macrophages": {
+      "annotation": "transferred label",
+      "n_cells": 8930,
+      "markers": [
+        {
+          "gene": "OLR1",
+          "lfc": 2.93,
+          "pct1": 0.561,
+          "pct2": 0.064
+        },
+        {
+          "gene": "CHIT1",
+          "lfc": 2.8,
+          "pct1": 0.564,
+          "pct2": 0.115
+        },
+        {
+          "gene": "CCL18",
+          "lfc": 2.8,
+          "pct1": 0.507,
+          "pct2": 0.074
+        },
+        {
+          "gene": "APOC1",
+          "lfc": 2.77,
+          "pct1": 0.935,
+          "pct2": 0.275
+        },
+        {
+          "gene": "LIPA",
+          "lfc": 2.58,
+          "pct1": 0.793,
+          "pct2": 0.172
+        },
+        {
+          "gene": "TREM2",
+          "lfc": 2.49,
+          "pct1": 0.273,
+          "pct2": 0.027
+        },
+        {
+          "gene": "CTSD",
+          "lfc": 2.47,
+          "pct1": 0.98,
+          "pct2": 0.449
+        },
+        {
+          "gene": "TFRC",
+          "lfc": 2.46,
+          "pct1": 0.662,
+          "pct2": 0.117
+        },
+        {
+          "gene": "GPNMB",
+          "lfc": 2.43,
+          "pct1": 0.72,
+          "pct2": 0.131
+        },
+        {
+          "gene": "ACP5",
+          "lfc": 2.41,
+          "pct1": 0.724,
+          "pct2": 0.129
+        },
+        {
+          "gene": "APOE",
+          "lfc": 2.37,
+          "pct1": 0.976,
+          "pct2": 0.43
+        },
+        {
+          "gene": "VSIG4",
+          "lfc": 2.34,
+          "pct1": 0.408,
+          "pct2": 0.058
+        },
+        {
+          "gene": "MS4A7",
+          "lfc": 2.32,
+          "pct1": 0.675,
+          "pct2": 0.099
+        },
+        {
+          "gene": "CYP27A1",
+          "lfc": 2.28,
+          "pct1": 0.733,
+          "pct2": 0.148
+        },
+        {
+          "gene": "MRC1",
+          "lfc": 2.28,
+          "pct1": 0.342,
+          "pct2": 0.051
+        },
+        {
+          "gene": "MSR1",
+          "lfc": 2.27,
+          "pct1": 0.66,
+          "pct2": 0.11
+        },
+        {
+          "gene": "MARCO",
+          "lfc": 2.23,
+          "pct1": 0.535,
+          "pct2": 0.108
+        },
+        {
+          "gene": "C1QB",
+          "lfc": 2.21,
+          "pct1": 0.833,
+          "pct2": 0.201
+        },
+        {
+          "gene": "RBP4",
+          "lfc": 2.08,
+          "pct1": 0.16,
+          "pct2": 0.021
+        },
+        {
+          "gene": "SLC1A3",
+          "lfc": 2.07,
+          "pct1": 0.58,
+          "pct2": 0.097
+        }
+      ]
+    },
+    "FOLR2⁺ resident macrophages": {
+      "annotation": "transferred label",
+      "n_cells": 16382,
+      "markers": [
+        {
+          "gene": "CD163",
+          "lfc": 2.81,
+          "pct1": 0.25,
+          "pct2": 0.078
+        },
+        {
+          "gene": "MS4A7",
+          "lfc": 2.73,
+          "pct1": 0.323,
+          "pct2": 0.108
+        },
+        {
+          "gene": "FOLR2",
+          "lfc": 2.33,
+          "pct1": 0.101,
+          "pct2": 0.039
+        },
+        {
+          "gene": "STAB1",
+          "lfc": 2.32,
+          "pct1": 0.234,
+          "pct2": 0.093
+        },
+        {
+          "gene": "MS4A6A",
+          "lfc": 2.31,
+          "pct1": 0.257,
+          "pct2": 0.107
+        },
+        {
+          "gene": "MRC1",
+          "lfc": 2.29,
+          "pct1": 0.137,
+          "pct2": 0.056
+        },
+        {
+          "gene": "MS4A4A",
+          "lfc": 2.22,
+          "pct1": 0.129,
+          "pct2": 0.057
+        },
+        {
+          "gene": "SLCO2B1",
+          "lfc": 2.17,
+          "pct1": 0.258,
+          "pct2": 0.117
+        },
+        {
+          "gene": "KCNMA1",
+          "lfc": 2.1,
+          "pct1": 0.292,
+          "pct2": 0.138
+        },
+        {
+          "gene": "SLC1A3",
+          "lfc": 2.03,
+          "pct1": 0.21,
+          "pct2": 0.106
+        },
+        {
+          "gene": "C1QC",
+          "lfc": 2.01,
+          "pct1": 0.565,
+          "pct2": 0.274
+        },
+        {
+          "gene": "C5AR1",
+          "lfc": 1.95,
+          "pct1": 0.157,
+          "pct2": 0.084
+        },
+        {
+          "gene": "CD14",
+          "lfc": 1.93,
+          "pct1": 0.345,
+          "pct2": 0.176
+        },
+        {
+          "gene": "LGMN",
+          "lfc": 1.89,
+          "pct1": 0.289,
+          "pct2": 0.163
+        },
+        {
+          "gene": "MSR1",
+          "lfc": 1.89,
+          "pct1": 0.231,
+          "pct2": 0.12
+        },
+        {
+          "gene": "C1QB",
+          "lfc": 1.89,
+          "pct1": 0.42,
+          "pct2": 0.211
+        },
+        {
+          "gene": "CSF1R",
+          "lfc": 1.87,
+          "pct1": 0.112,
+          "pct2": 0.059
+        },
+        {
+          "gene": "LAIR1",
+          "lfc": 1.82,
+          "pct1": 0.227,
+          "pct2": 0.124
+        },
+        {
+          "gene": "C1QA",
+          "lfc": 1.8,
+          "pct1": 0.493,
+          "pct2": 0.269
+        },
+        {
+          "gene": "MAFB",
+          "lfc": 1.79,
+          "pct1": 0.153,
+          "pct2": 0.09
+        }
+      ]
+    },
+    "Fibroblast, IEG-high (mixed alveolar/adventitial)": {
+      "annotation": "transferred label",
+      "n_cells": 1806,
+      "markers": [
+        {
+          "gene": "MMP19",
+          "lfc": 3.21,
+          "pct1": 0.422,
+          "pct2": 0.088
+        },
+        {
+          "gene": "THBS1",
+          "lfc": 2.76,
+          "pct1": 0.681,
+          "pct2": 0.215
+        },
+        {
+          "gene": "CCL2",
+          "lfc": 2.71,
+          "pct1": 0.229,
+          "pct2": 0.063
+        },
+        {
+          "gene": "MEG3",
+          "lfc": 2.68,
+          "pct1": 0.217,
+          "pct2": 0.057
+        },
+        {
+          "gene": "HAS2",
+          "lfc": 2.41,
+          "pct1": 0.126,
+          "pct2": 0.041
+        },
+        {
+          "gene": "SERPINE1",
+          "lfc": 2.39,
+          "pct1": 0.388,
+          "pct2": 0.123
+        },
+        {
+          "gene": "COL14A1",
+          "lfc": 2.3,
+          "pct1": 0.203,
+          "pct2": 0.065
+        },
+        {
+          "gene": "LAMA2",
+          "lfc": 2.3,
+          "pct1": 0.112,
+          "pct2": 0.036
+        },
+        {
+          "gene": "SPSB1",
+          "lfc": 2.22,
+          "pct1": 0.281,
+          "pct2": 0.105
+        },
+        {
+          "gene": "C7",
+          "lfc": 2.22,
+          "pct1": 0.302,
+          "pct2": 0.095
+        },
+        {
+          "gene": "NFATC1",
+          "lfc": 2.22,
+          "pct1": 0.251,
+          "pct2": 0.102
+        },
+        {
+          "gene": "COL16A1",
+          "lfc": 2.22,
+          "pct1": 0.25,
+          "pct2": 0.084
+        },
+        {
+          "gene": "FOSB",
+          "lfc": 2.21,
+          "pct1": 0.463,
+          "pct2": 0.188
+        },
+        {
+          "gene": "EMP1",
+          "lfc": 2.2,
+          "pct1": 0.5,
+          "pct2": 0.207
+        },
+        {
+          "gene": "ALDH1A3",
+          "lfc": 2.18,
+          "pct1": 0.162,
+          "pct2": 0.063
+        },
+        {
+          "gene": "CCN1",
+          "lfc": 2.17,
+          "pct1": 0.409,
+          "pct2": 0.151
+        },
+        {
+          "gene": "BATF3",
+          "lfc": 2.1,
+          "pct1": 0.11,
+          "pct2": 0.041
+        },
+        {
+          "gene": "MYC",
+          "lfc": 2.09,
+          "pct1": 0.21,
+          "pct2": 0.087
+        },
+        {
+          "gene": "LIF",
+          "lfc": 2.08,
+          "pct1": 0.114,
+          "pct2": 0.048
+        },
+        {
+          "gene": "THBS2",
+          "lfc": 2.01,
+          "pct1": 0.415,
+          "pct2": 0.147
+        }
+      ]
+    },
+    "Fibrotic fibroblast (CTHRC1+, ECM remodelling)": {
+      "annotation": "transferred label",
+      "n_cells": 23077,
+      "markers": [
+        {
+          "gene": "COL12A1",
+          "lfc": 3.12,
+          "pct1": 0.223,
+          "pct2": 0.045
+        },
+        {
+          "gene": "THBS2",
+          "lfc": 3.1,
+          "pct1": 0.616,
+          "pct2": 0.137
+        },
+        {
+          "gene": "COL1A1",
+          "lfc": 3.06,
+          "pct1": 0.984,
+          "pct2": 0.434
+        },
+        {
+          "gene": "COL11A1",
+          "lfc": 2.99,
+          "pct1": 0.132,
+          "pct2": 0.025
+        },
+        {
+          "gene": "COL1A2",
+          "lfc": 2.96,
+          "pct1": 0.918,
+          "pct2": 0.321
+        },
+        {
+          "gene": "SFRP4",
+          "lfc": 2.84,
+          "pct1": 0.214,
+          "pct2": 0.046
+        },
+        {
+          "gene": "VCAN",
+          "lfc": 2.84,
+          "pct1": 0.308,
+          "pct2": 0.069
+        },
+        {
+          "gene": "COL3A1",
+          "lfc": 2.82,
+          "pct1": 0.92,
+          "pct2": 0.313
+        },
+        {
+          "gene": "POSTN",
+          "lfc": 2.81,
+          "pct1": 0.79,
+          "pct2": 0.233
+        },
+        {
+          "gene": "COL5A2",
+          "lfc": 2.62,
+          "pct1": 0.409,
+          "pct2": 0.106
+        },
+        {
+          "gene": "ACTA2",
+          "lfc": 2.61,
+          "pct1": 0.681,
+          "pct2": 0.245
+        },
+        {
+          "gene": "CCN2",
+          "lfc": 2.6,
+          "pct1": 0.407,
+          "pct2": 0.124
+        },
+        {
+          "gene": "COL5A1",
+          "lfc": 2.6,
+          "pct1": 0.342,
+          "pct2": 0.091
+        },
+        {
+          "gene": "COL8A1",
+          "lfc": 2.52,
+          "pct1": 0.181,
+          "pct2": 0.047
+        },
+        {
+          "gene": "GREM1",
+          "lfc": 2.51,
+          "pct1": 0.179,
+          "pct2": 0.046
+        },
+        {
+          "gene": "MMP2",
+          "lfc": 2.46,
+          "pct1": 0.744,
+          "pct2": 0.268
+        },
+        {
+          "gene": "TAGLN",
+          "lfc": 2.44,
+          "pct1": 0.74,
+          "pct2": 0.289
+        },
+        {
+          "gene": "SFRP2",
+          "lfc": 2.36,
+          "pct1": 0.461,
+          "pct2": 0.144
+        },
+        {
+          "gene": "SPARC",
+          "lfc": 2.34,
+          "pct1": 0.786,
+          "pct2": 0.343
+        },
+        {
+          "gene": "LUM",
+          "lfc": 2.33,
+          "pct1": 0.836,
+          "pct2": 0.324
+        }
+      ]
+    },
+    "GZMB+ CD8 T cells": {
+      "annotation": "transferred label",
+      "n_cells": 83,
+      "markers": [
+        {
+          "gene": "GZMH",
+          "lfc": 4.01,
+          "pct1": 0.518,
+          "pct2": 0.035
+        },
+        {
+          "gene": "GZMB",
+          "lfc": 3.98,
+          "pct1": 0.241,
+          "pct2": 0.019
+        },
+        {
+          "gene": "CD8B",
+          "lfc": 3.61,
+          "pct1": 0.349,
+          "pct2": 0.034
+        },
+        {
+          "gene": "NKG7",
+          "lfc": 3.52,
+          "pct1": 0.566,
+          "pct2": 0.066
+        },
+        {
+          "gene": "GZMA",
+          "lfc": 3.46,
+          "pct1": 0.458,
+          "pct2": 0.041
+        },
+        {
+          "gene": "PRF1",
+          "lfc": 3.36,
+          "pct1": 0.265,
+          "pct2": 0.026
+        },
+        {
+          "gene": "CCL5",
+          "lfc": 3.33,
+          "pct1": 0.928,
+          "pct2": 0.164
+        },
+        {
+          "gene": "CTSW",
+          "lfc": 3.11,
+          "pct1": 0.337,
+          "pct2": 0.043
+        },
+        {
+          "gene": "LAG3",
+          "lfc": 3.07,
+          "pct1": 0.41,
+          "pct2": 0.053
+        },
+        {
+          "gene": "CD8A",
+          "lfc": 3.04,
+          "pct1": 0.277,
+          "pct2": 0.031
+        },
+        {
+          "gene": "FASLG",
+          "lfc": 2.83,
+          "pct1": 0.217,
+          "pct2": 0.029
+        },
+        {
+          "gene": "GZMK",
+          "lfc": 2.8,
+          "pct1": 0.373,
+          "pct2": 0.052
+        },
+        {
+          "gene": "CCL4",
+          "lfc": 2.76,
+          "pct1": 0.47,
+          "pct2": 0.091
+        },
+        {
+          "gene": "TRBC2",
+          "lfc": 2.63,
+          "pct1": 0.627,
+          "pct2": 0.118
+        },
+        {
+          "gene": "CD3G",
+          "lfc": 2.62,
+          "pct1": 0.217,
+          "pct2": 0.03
+        },
+        {
+          "gene": "SH2D1A",
+          "lfc": 2.58,
+          "pct1": 0.253,
+          "pct2": 0.036
+        },
+        {
+          "gene": "LINC02446",
+          "lfc": 2.57,
+          "pct1": 0.12,
+          "pct2": 0.021
+        },
+        {
+          "gene": "SAMD3",
+          "lfc": 2.56,
+          "pct1": 0.241,
+          "pct2": 0.037
+        },
+        {
+          "gene": "CCR5",
+          "lfc": 2.53,
+          "pct1": 0.181,
+          "pct2": 0.031
+        },
+        {
+          "gene": "CD69",
+          "lfc": 2.42,
+          "pct1": 0.386,
+          "pct2": 0.08
+        }
+      ]
+    },
+    "GZMK+ CD8+ T cells": {
+      "annotation": "transferred label",
+      "n_cells": 15831,
+      "markers": [
+        {
+          "gene": "GZMK",
+          "lfc": 2.72,
+          "pct1": 0.18,
+          "pct2": 0.049
+        },
+        {
+          "gene": "KLRG1",
+          "lfc": 2.7,
+          "pct1": 0.14,
+          "pct2": 0.037
+        },
+        {
+          "gene": "CCL5",
+          "lfc": 2.53,
+          "pct1": 0.473,
+          "pct2": 0.157
+        },
+        {
+          "gene": "SAMD3",
+          "lfc": 2.44,
+          "pct1": 0.118,
+          "pct2": 0.035
+        },
+        {
+          "gene": "GZMA",
+          "lfc": 2.41,
+          "pct1": 0.129,
+          "pct2": 0.039
+        },
+        {
+          "gene": "NKG7",
+          "lfc": 2.3,
+          "pct1": 0.18,
+          "pct2": 0.063
+        },
+        {
+          "gene": "TIGIT",
+          "lfc": 2.14,
+          "pct1": 0.194,
+          "pct2": 0.076
+        },
+        {
+          "gene": "CST7",
+          "lfc": 2.09,
+          "pct1": 0.186,
+          "pct2": 0.081
+        },
+        {
+          "gene": "ITK",
+          "lfc": 2.02,
+          "pct1": 0.169,
+          "pct2": 0.064
+        },
+        {
+          "gene": "TRBC1",
+          "lfc": 1.99,
+          "pct1": 0.3,
+          "pct2": 0.12
+        },
+        {
+          "gene": "CD3E",
+          "lfc": 1.96,
+          "pct1": 0.179,
+          "pct2": 0.071
+        },
+        {
+          "gene": "CD2",
+          "lfc": 1.94,
+          "pct1": 0.246,
+          "pct2": 0.106
+        },
+        {
+          "gene": "TRBC2",
+          "lfc": 1.93,
+          "pct1": 0.27,
+          "pct2": 0.114
+        },
+        {
+          "gene": "CD3D",
+          "lfc": 1.86,
+          "pct1": 0.203,
+          "pct2": 0.094
+        },
+        {
+          "gene": "LCK",
+          "lfc": 1.84,
+          "pct1": 0.139,
+          "pct2": 0.065
+        },
+        {
+          "gene": "CD6",
+          "lfc": 1.84,
+          "pct1": 0.124,
+          "pct2": 0.056
+        },
+        {
+          "gene": "CCL4",
+          "lfc": 1.81,
+          "pct1": 0.179,
+          "pct2": 0.089
+        },
+        {
+          "gene": "CD247",
+          "lfc": 1.78,
+          "pct1": 0.138,
+          "pct2": 0.063
+        },
+        {
+          "gene": "CD28",
+          "lfc": 1.77,
+          "pct1": 0.153,
+          "pct2": 0.071
+        },
+        {
+          "gene": "PTGDR",
+          "lfc": 1.76,
+          "pct1": 0.12,
+          "pct2": 0.059
+        }
+      ]
+    },
+    "General capillary EC (FCN3+/IL7R+)": {
+      "annotation": "transferred label",
+      "n_cells": 11656,
+      "markers": [
+        {
+          "gene": "LDB2",
+          "lfc": 3.17,
+          "pct1": 0.332,
+          "pct2": 0.083
+        },
+        {
+          "gene": "CLDN5",
+          "lfc": 3.13,
+          "pct1": 0.323,
+          "pct2": 0.072
+        },
+        {
+          "gene": "VWF",
+          "lfc": 2.78,
+          "pct1": 0.326,
+          "pct2": 0.076
+        },
+        {
+          "gene": "RAMP3",
+          "lfc": 2.78,
+          "pct1": 0.207,
+          "pct2": 0.06
+        },
+        {
+          "gene": "ADAMTS9",
+          "lfc": 2.63,
+          "pct1": 0.167,
+          "pct2": 0.062
+        },
+        {
+          "gene": "CD93",
+          "lfc": 2.62,
+          "pct1": 0.422,
+          "pct2": 0.141
+        },
+        {
+          "gene": "PCDH17",
+          "lfc": 2.6,
+          "pct1": 0.12,
+          "pct2": 0.044
+        },
+        {
+          "gene": "CLEC14A",
+          "lfc": 2.59,
+          "pct1": 0.159,
+          "pct2": 0.054
+        },
+        {
+          "gene": "LYVE1",
+          "lfc": 2.57,
+          "pct1": 0.109,
+          "pct2": 0.04
+        },
+        {
+          "gene": "EPAS1",
+          "lfc": 2.55,
+          "pct1": 0.429,
+          "pct2": 0.179
+        },
+        {
+          "gene": "ESAM",
+          "lfc": 2.54,
+          "pct1": 0.167,
+          "pct2": 0.064
+        },
+        {
+          "gene": "PLK2",
+          "lfc": 2.52,
+          "pct1": 0.235,
+          "pct2": 0.094
+        },
+        {
+          "gene": "ADGRL2",
+          "lfc": 2.49,
+          "pct1": 0.122,
+          "pct2": 0.048
+        },
+        {
+          "gene": "RAMP2",
+          "lfc": 2.48,
+          "pct1": 0.113,
+          "pct2": 0.045
+        },
+        {
+          "gene": "CAVIN2",
+          "lfc": 2.48,
+          "pct1": 0.243,
+          "pct2": 0.095
+        },
+        {
+          "gene": "NOTCH4",
+          "lfc": 2.48,
+          "pct1": 0.124,
+          "pct2": 0.045
+        },
+        {
+          "gene": "STC1",
+          "lfc": 2.44,
+          "pct1": 0.111,
+          "pct2": 0.045
+        },
+        {
+          "gene": "ENPP2",
+          "lfc": 2.43,
+          "pct1": 0.228,
+          "pct2": 0.097
+        },
+        {
+          "gene": "CD34",
+          "lfc": 2.39,
+          "pct1": 0.137,
+          "pct2": 0.054
+        },
+        {
+          "gene": "PLVAP",
+          "lfc": 2.32,
+          "pct1": 0.188,
+          "pct2": 0.074
+        }
+      ]
+    },
+    "Hobit+ CD8+ T cells": {
+      "annotation": "transferred label",
+      "n_cells": 1430,
+      "markers": [
+        {
+          "gene": "CCL5",
+          "lfc": 2.51,
+          "pct1": 0.484,
+          "pct2": 0.162
+        },
+        {
+          "gene": "PTGDR",
+          "lfc": 2.34,
+          "pct1": 0.16,
+          "pct2": 0.06
+        },
+        {
+          "gene": "LAG3",
+          "lfc": 2.26,
+          "pct1": 0.115,
+          "pct2": 0.053
+        },
+        {
+          "gene": "CCR2",
+          "lfc": 2.19,
+          "pct1": 0.106,
+          "pct2": 0.044
+        },
+        {
+          "gene": "IL7R",
+          "lfc": 2.18,
+          "pct1": 0.353,
+          "pct2": 0.137
+        },
+        {
+          "gene": "NKG7",
+          "lfc": 2.13,
+          "pct1": 0.155,
+          "pct2": 0.065
+        },
+        {
+          "gene": "GNLY",
+          "lfc": 2.12,
+          "pct1": 0.129,
+          "pct2": 0.059
+        },
+        {
+          "gene": "CD69",
+          "lfc": 2.08,
+          "pct1": 0.184,
+          "pct2": 0.079
+        },
+        {
+          "gene": "CD2",
+          "lfc": 2.03,
+          "pct1": 0.261,
+          "pct2": 0.108
+        },
+        {
+          "gene": "CD3E",
+          "lfc": 1.99,
+          "pct1": 0.164,
+          "pct2": 0.073
+        },
+        {
+          "gene": "PTGER2",
+          "lfc": 1.93,
+          "pct1": 0.134,
+          "pct2": 0.068
+        },
+        {
+          "gene": "STAT4",
+          "lfc": 1.93,
+          "pct1": 0.15,
+          "pct2": 0.069
+        },
+        {
+          "gene": "TRBC2",
+          "lfc": 1.92,
+          "pct1": 0.247,
+          "pct2": 0.117
+        },
+        {
+          "gene": "LCK",
+          "lfc": 1.85,
+          "pct1": 0.134,
+          "pct2": 0.066
+        },
+        {
+          "gene": "ITK",
+          "lfc": 1.81,
+          "pct1": 0.141,
+          "pct2": 0.067
+        },
+        {
+          "gene": "CD3D",
+          "lfc": 1.79,
+          "pct1": 0.19,
+          "pct2": 0.096
+        },
+        {
+          "gene": "CD6",
+          "lfc": 1.78,
+          "pct1": 0.108,
+          "pct2": 0.057
+        },
+        {
+          "gene": "NLRC3",
+          "lfc": 1.75,
+          "pct1": 0.108,
+          "pct2": 0.058
+        },
+        {
+          "gene": "CD96",
+          "lfc": 1.73,
+          "pct1": 0.121,
+          "pct2": 0.064
+        },
+        {
+          "gene": "ETS1",
+          "lfc": 1.72,
+          "pct1": 0.101,
+          "pct2": 0.056
+        }
+      ]
+    },
+    "Hypoxic inflammatory fibroblast (CA9+, hypoxia; check myeloid ambient)": {
+      "annotation": "transferred label",
+      "n_cells": 8762,
+      "markers": [
+        {
+          "gene": "MMP9",
+          "lfc": 3.54,
+          "pct1": 0.515,
+          "pct2": 0.102
+        },
+        {
+          "gene": "TNC",
+          "lfc": 3.28,
+          "pct1": 0.396,
+          "pct2": 0.06
+        },
+        {
+          "gene": "SERPINE1",
+          "lfc": 2.93,
+          "pct1": 0.515,
+          "pct2": 0.116
+        },
+        {
+          "gene": "GREM1",
+          "lfc": 2.82,
+          "pct1": 0.258,
+          "pct2": 0.044
+        },
+        {
+          "gene": "LOXL2",
+          "lfc": 2.77,
+          "pct1": 0.343,
+          "pct2": 0.066
+        },
+        {
+          "gene": "FN1",
+          "lfc": 2.72,
+          "pct1": 0.811,
+          "pct2": 0.264
+        },
+        {
+          "gene": "MME",
+          "lfc": 2.6,
+          "pct1": 0.123,
+          "pct2": 0.023
+        },
+        {
+          "gene": "SPP1",
+          "lfc": 2.6,
+          "pct1": 0.554,
+          "pct2": 0.091
+        },
+        {
+          "gene": "IL6",
+          "lfc": 2.51,
+          "pct1": 0.1,
+          "pct2": 0.038
+        },
+        {
+          "gene": "LOX",
+          "lfc": 2.38,
+          "pct1": 0.269,
+          "pct2": 0.078
+        },
+        {
+          "gene": "COL7A1",
+          "lfc": 2.29,
+          "pct1": 0.145,
+          "pct2": 0.036
+        },
+        {
+          "gene": "CCN1",
+          "lfc": 2.26,
+          "pct1": 0.478,
+          "pct2": 0.145
+        },
+        {
+          "gene": "TIMP1",
+          "lfc": 2.25,
+          "pct1": 0.66,
+          "pct2": 0.242
+        },
+        {
+          "gene": "MARCO",
+          "lfc": 2.19,
+          "pct1": 0.436,
+          "pct2": 0.11
+        },
+        {
+          "gene": "COL6A2",
+          "lfc": 2.17,
+          "pct1": 0.805,
+          "pct2": 0.269
+        },
+        {
+          "gene": "COL6A3",
+          "lfc": 2.16,
+          "pct1": 0.772,
+          "pct2": 0.221
+        },
+        {
+          "gene": "RGS16",
+          "lfc": 2.16,
+          "pct1": 0.209,
+          "pct2": 0.061
+        },
+        {
+          "gene": "PLOD2",
+          "lfc": 2.08,
+          "pct1": 0.164,
+          "pct2": 0.046
+        },
+        {
+          "gene": "COL6A1",
+          "lfc": 2.05,
+          "pct1": 0.721,
+          "pct2": 0.236
+        },
+        {
+          "gene": "TGFBI",
+          "lfc": 2,
+          "pct1": 0.253,
+          "pct2": 0.079
+        }
+      ]
+    },
+    "Inflammatory fibroblast (CXCL9+, IFN-gamma)": {
+      "annotation": "transferred label",
+      "n_cells": 25642,
+      "markers": [
+        {
+          "gene": "TNC",
+          "lfc": 2.97,
+          "pct1": 0.348,
+          "pct2": 0.061
+        },
+        {
+          "gene": "TWIST1",
+          "lfc": 2.29,
+          "pct1": 0.166,
+          "pct2": 0.038
+        },
+        {
+          "gene": "CCL19",
+          "lfc": 2.28,
+          "pct1": 0.35,
+          "pct2": 0.115
+        },
+        {
+          "gene": "COL3A1",
+          "lfc": 2.28,
+          "pct1": 0.912,
+          "pct2": 0.313
+        },
+        {
+          "gene": "COL6A3",
+          "lfc": 2.2,
+          "pct1": 0.74,
+          "pct2": 0.222
+        },
+        {
+          "gene": "GREM1",
+          "lfc": 2.15,
+          "pct1": 0.197,
+          "pct2": 0.045
+        },
+        {
+          "gene": "COL6A2",
+          "lfc": 2.13,
+          "pct1": 0.777,
+          "pct2": 0.27
+        },
+        {
+          "gene": "POSTN",
+          "lfc": 2.13,
+          "pct1": 0.763,
+          "pct2": 0.234
+        },
+        {
+          "gene": "COL5A2",
+          "lfc": 2.11,
+          "pct1": 0.435,
+          "pct2": 0.105
+        },
+        {
+          "gene": "RGS16",
+          "lfc": 2.09,
+          "pct1": 0.225,
+          "pct2": 0.061
+        },
+        {
+          "gene": "COL6A1",
+          "lfc": 2.08,
+          "pct1": 0.704,
+          "pct2": 0.237
+        },
+        {
+          "gene": "ABI3BP",
+          "lfc": 2.07,
+          "pct1": 0.27,
+          "pct2": 0.067
+        },
+        {
+          "gene": "TIMP1",
+          "lfc": 2.01,
+          "pct1": 0.633,
+          "pct2": 0.243
+        },
+        {
+          "gene": "COL1A1",
+          "lfc": 1.99,
+          "pct1": 0.966,
+          "pct2": 0.434
+        },
+        {
+          "gene": "MMP2",
+          "lfc": 1.96,
+          "pct1": 0.779,
+          "pct2": 0.267
+        },
+        {
+          "gene": "SFRP2",
+          "lfc": 1.93,
+          "pct1": 0.475,
+          "pct2": 0.144
+        },
+        {
+          "gene": "FN1",
+          "lfc": 1.88,
+          "pct1": 0.697,
+          "pct2": 0.267
+        },
+        {
+          "gene": "COL1A2",
+          "lfc": 1.87,
+          "pct1": 0.885,
+          "pct2": 0.321
+        },
+        {
+          "gene": "VCAN",
+          "lfc": 1.85,
+          "pct1": 0.285,
+          "pct2": 0.07
+        },
+        {
+          "gene": "THBS2",
+          "lfc": 1.8,
+          "pct1": 0.51,
+          "pct2": 0.14
+        }
+      ]
+    },
+    "KRT5-/KRT17+ aberrant basaloid (CDH2+, possible fibroblast/myeloid doublet admixture)": {
+      "annotation": "transferred label",
+      "n_cells": 13629,
+      "markers": [
+        {
+          "gene": "KRT7",
+          "lfc": 3.94,
+          "pct1": 0.76,
+          "pct2": 0.089
+        },
+        {
+          "gene": "MMP7",
+          "lfc": 3.9,
+          "pct1": 0.516,
+          "pct2": 0.04
+        },
+        {
+          "gene": "KRT17",
+          "lfc": 3.61,
+          "pct1": 0.365,
+          "pct2": 0.04
+        },
+        {
+          "gene": "ITGB6",
+          "lfc": 3.32,
+          "pct1": 0.576,
+          "pct2": 0.059
+        },
+        {
+          "gene": "KRT19",
+          "lfc": 3.31,
+          "pct1": 0.559,
+          "pct2": 0.063
+        },
+        {
+          "gene": "KRT8",
+          "lfc": 3.23,
+          "pct1": 0.686,
+          "pct2": 0.102
+        },
+        {
+          "gene": "PCP4",
+          "lfc": 3.21,
+          "pct1": 0.287,
+          "pct2": 0.026
+        },
+        {
+          "gene": "PTGS2",
+          "lfc": 3.19,
+          "pct1": 0.316,
+          "pct2": 0.031
+        },
+        {
+          "gene": "NTM",
+          "lfc": 3.03,
+          "pct1": 0.396,
+          "pct2": 0.045
+        },
+        {
+          "gene": "TACSTD2",
+          "lfc": 2.97,
+          "pct1": 0.584,
+          "pct2": 0.079
+        },
+        {
+          "gene": "COL4A3",
+          "lfc": 2.95,
+          "pct1": 0.328,
+          "pct2": 0.034
+        },
+        {
+          "gene": "LAMC2",
+          "lfc": 2.75,
+          "pct1": 0.299,
+          "pct2": 0.036
+        },
+        {
+          "gene": "CLDN4",
+          "lfc": 2.67,
+          "pct1": 0.56,
+          "pct2": 0.083
+        },
+        {
+          "gene": "GDF15",
+          "lfc": 2.63,
+          "pct1": 0.316,
+          "pct2": 0.051
+        },
+        {
+          "gene": "CDH3",
+          "lfc": 2.55,
+          "pct1": 0.251,
+          "pct2": 0.03
+        },
+        {
+          "gene": "MSLN",
+          "lfc": 2.52,
+          "pct1": 0.645,
+          "pct2": 0.098
+        },
+        {
+          "gene": "CEACAM6",
+          "lfc": 2.47,
+          "pct1": 0.297,
+          "pct2": 0.042
+        },
+        {
+          "gene": "LAMB3",
+          "lfc": 2.45,
+          "pct1": 0.354,
+          "pct2": 0.052
+        },
+        {
+          "gene": "PDGFA",
+          "lfc": 2.44,
+          "pct1": 0.426,
+          "pct2": 0.066
+        },
+        {
+          "gene": "CXCL14",
+          "lfc": 2.43,
+          "pct1": 0.258,
+          "pct2": 0.047
+        }
+      ]
+    },
+    "LAMP3+ DC": {
+      "annotation": "transferred label",
+      "n_cells": 3080,
+      "markers": [
+        {
+          "gene": "CCR7",
+          "lfc": 2.97,
+          "pct1": 0.257,
+          "pct2": 0.04
+        },
+        {
+          "gene": "IDO1",
+          "lfc": 2.59,
+          "pct1": 0.232,
+          "pct2": 0.046
+        },
+        {
+          "gene": "CD83",
+          "lfc": 2.41,
+          "pct1": 0.186,
+          "pct2": 0.05
+        },
+        {
+          "gene": "CCL17",
+          "lfc": 2.34,
+          "pct1": 0.138,
+          "pct2": 0.049
+        },
+        {
+          "gene": "CXCL9",
+          "lfc": 2.34,
+          "pct1": 0.428,
+          "pct2": 0.118
+        },
+        {
+          "gene": "CSF2RA",
+          "lfc": 2.29,
+          "pct1": 0.36,
+          "pct2": 0.105
+        },
+        {
+          "gene": "BIRC3",
+          "lfc": 2.23,
+          "pct1": 0.236,
+          "pct2": 0.06
+        },
+        {
+          "gene": "LY75",
+          "lfc": 2.21,
+          "pct1": 0.151,
+          "pct2": 0.038
+        },
+        {
+          "gene": "CCL19",
+          "lfc": 2.11,
+          "pct1": 0.438,
+          "pct2": 0.115
+        },
+        {
+          "gene": "DUSP5",
+          "lfc": 1.94,
+          "pct1": 0.218,
+          "pct2": 0.069
+        },
+        {
+          "gene": "TRAF1",
+          "lfc": 1.83,
+          "pct1": 0.251,
+          "pct2": 0.076
+        },
+        {
+          "gene": "LAMP3",
+          "lfc": 1.82,
+          "pct1": 0.259,
+          "pct2": 0.087
+        },
+        {
+          "gene": "DUSP4",
+          "lfc": 1.76,
+          "pct1": 0.113,
+          "pct2": 0.033
+        },
+        {
+          "gene": "KDM2B",
+          "lfc": 1.74,
+          "pct1": 0.214,
+          "pct2": 0.081
+        },
+        {
+          "gene": "MARCKSL1",
+          "lfc": 1.65,
+          "pct1": 0.306,
+          "pct2": 0.117
+        },
+        {
+          "gene": "KIF2A",
+          "lfc": 1.65,
+          "pct1": 0.214,
+          "pct2": 0.075
+        },
+        {
+          "gene": "CD274",
+          "lfc": 1.63,
+          "pct1": 0.135,
+          "pct2": 0.046
+        },
+        {
+          "gene": "LGALS2",
+          "lfc": 1.57,
+          "pct1": 0.178,
+          "pct2": 0.056
+        },
+        {
+          "gene": "TTYH2",
+          "lfc": 1.54,
+          "pct1": 0.118,
+          "pct2": 0.044
+        },
+        {
+          "gene": "PLEK",
+          "lfc": 1.52,
+          "pct1": 0.29,
+          "pct2": 0.101
+        }
+      ]
+    },
+    "Lymphatic EC (PROX1+/CCL21+)": {
+      "annotation": "transferred label",
+      "n_cells": 3912,
+      "markers": [
+        {
+          "gene": "CCL21",
+          "lfc": 6.15,
+          "pct1": 0.516,
+          "pct2": 0.023
+        },
+        {
+          "gene": "FABP4",
+          "lfc": 4.29,
+          "pct1": 0.272,
+          "pct2": 0.022
+        },
+        {
+          "gene": "PROX1",
+          "lfc": 4.19,
+          "pct1": 0.309,
+          "pct2": 0.025
+        },
+        {
+          "gene": "MMRN1",
+          "lfc": 3.5,
+          "pct1": 0.284,
+          "pct2": 0.035
+        },
+        {
+          "gene": "RELN",
+          "lfc": 3.46,
+          "pct1": 0.177,
+          "pct2": 0.021
+        },
+        {
+          "gene": "TFF3",
+          "lfc": 3.03,
+          "pct1": 0.199,
+          "pct2": 0.038
+        },
+        {
+          "gene": "SEMA3A",
+          "lfc": 2.99,
+          "pct1": 0.106,
+          "pct2": 0.016
+        },
+        {
+          "gene": "TIE1",
+          "lfc": 2.97,
+          "pct1": 0.224,
+          "pct2": 0.035
+        },
+        {
+          "gene": "PDPN",
+          "lfc": 2.78,
+          "pct1": 0.353,
+          "pct2": 0.087
+        },
+        {
+          "gene": "ITGA9",
+          "lfc": 2.65,
+          "pct1": 0.301,
+          "pct2": 0.071
+        },
+        {
+          "gene": "ANGPT2",
+          "lfc": 2.63,
+          "pct1": 0.161,
+          "pct2": 0.034
+        },
+        {
+          "gene": "KLHL3",
+          "lfc": 2.55,
+          "pct1": 0.156,
+          "pct2": 0.034
+        },
+        {
+          "gene": "ADGRG3",
+          "lfc": 2.52,
+          "pct1": 0.173,
+          "pct2": 0.036
+        },
+        {
+          "gene": "GNG11",
+          "lfc": 2.46,
+          "pct1": 0.268,
+          "pct2": 0.062
+        },
+        {
+          "gene": "DIPK2B",
+          "lfc": 2.42,
+          "pct1": 0.143,
+          "pct2": 0.028
+        },
+        {
+          "gene": "SHC1",
+          "lfc": 2.42,
+          "pct1": 0.38,
+          "pct2": 0.115
+        },
+        {
+          "gene": "CALCRL",
+          "lfc": 2.38,
+          "pct1": 0.194,
+          "pct2": 0.041
+        },
+        {
+          "gene": "KDR",
+          "lfc": 2.35,
+          "pct1": 0.193,
+          "pct2": 0.044
+        },
+        {
+          "gene": "MYCT1",
+          "lfc": 2.32,
+          "pct1": 0.123,
+          "pct2": 0.027
+        },
+        {
+          "gene": "STAB1",
+          "lfc": 2.28,
+          "pct1": 0.331,
+          "pct2": 0.092
+        }
+      ]
+    },
+    "Lymphoid-stroma fibroblast (CXCL13+/CCL19+)": {
+      "annotation": "transferred label",
+      "n_cells": 5981,
+      "markers": [
+        {
+          "gene": "CXCL13",
+          "lfc": 3.08,
+          "pct1": 0.129,
+          "pct2": 0.032
+        },
+        {
+          "gene": "CCL19",
+          "lfc": 2.26,
+          "pct1": 0.33,
+          "pct2": 0.115
+        },
+        {
+          "gene": "VCAM1",
+          "lfc": 2.12,
+          "pct1": 0.219,
+          "pct2": 0.056
+        },
+        {
+          "gene": "ABI3BP",
+          "lfc": 2.1,
+          "pct1": 0.279,
+          "pct2": 0.067
+        },
+        {
+          "gene": "C3",
+          "lfc": 1.97,
+          "pct1": 0.534,
+          "pct2": 0.179
+        },
+        {
+          "gene": "COL6A3",
+          "lfc": 1.93,
+          "pct1": 0.768,
+          "pct2": 0.221
+        },
+        {
+          "gene": "LAMA2",
+          "lfc": 1.78,
+          "pct1": 0.137,
+          "pct2": 0.034
+        },
+        {
+          "gene": "LUM",
+          "lfc": 1.76,
+          "pct1": 0.902,
+          "pct2": 0.323
+        },
+        {
+          "gene": "C1S",
+          "lfc": 1.72,
+          "pct1": 0.769,
+          "pct2": 0.273
+        },
+        {
+          "gene": "COL3A1",
+          "lfc": 1.63,
+          "pct1": 0.867,
+          "pct2": 0.315
+        },
+        {
+          "gene": "C7",
+          "lfc": 1.63,
+          "pct1": 0.325,
+          "pct2": 0.091
+        },
+        {
+          "gene": "COL6A1",
+          "lfc": 1.62,
+          "pct1": 0.719,
+          "pct2": 0.236
+        },
+        {
+          "gene": "CYP7B1",
+          "lfc": 1.62,
+          "pct1": 0.222,
+          "pct2": 0.061
+        },
+        {
+          "gene": "CDH11",
+          "lfc": 1.62,
+          "pct1": 0.341,
+          "pct2": 0.091
+        },
+        {
+          "gene": "TDO2",
+          "lfc": 1.61,
+          "pct1": 0.132,
+          "pct2": 0.035
+        },
+        {
+          "gene": "SFRP2",
+          "lfc": 1.58,
+          "pct1": 0.463,
+          "pct2": 0.144
+        },
+        {
+          "gene": "COL6A2",
+          "lfc": 1.57,
+          "pct1": 0.782,
+          "pct2": 0.27
+        },
+        {
+          "gene": "COL5A2",
+          "lfc": 1.56,
+          "pct1": 0.373,
+          "pct2": 0.107
+        },
+        {
+          "gene": "ALDH1A3",
+          "lfc": 1.55,
+          "pct1": 0.2,
+          "pct2": 0.061
+        },
+        {
+          "gene": "FBLN1",
+          "lfc": 1.54,
+          "pct1": 0.57,
+          "pct2": 0.173
+        }
+      ]
+    },
+    "Mast": {
+      "annotation": "transferred label",
+      "n_cells": 5966,
+      "markers": [
+        {
+          "gene": "TPSAB1/2",
+          "lfc": 7,
+          "pct1": 0.78,
+          "pct2": 0.051
+        },
+        {
+          "gene": "CPA3",
+          "lfc": 6.42,
+          "pct1": 0.497,
+          "pct2": 0.013
+        },
+        {
+          "gene": "HDC",
+          "lfc": 5.82,
+          "pct1": 0.514,
+          "pct2": 0.022
+        },
+        {
+          "gene": "SLC18A2",
+          "lfc": 5.57,
+          "pct1": 0.479,
+          "pct2": 0.022
+        },
+        {
+          "gene": "KIT",
+          "lfc": 5.09,
+          "pct1": 0.538,
+          "pct2": 0.036
+        },
+        {
+          "gene": "IL1RL1",
+          "lfc": 5,
+          "pct1": 0.407,
+          "pct2": 0.024
+        },
+        {
+          "gene": "GATA2",
+          "lfc": 4.81,
+          "pct1": 0.592,
+          "pct2": 0.048
+        },
+        {
+          "gene": "MS4A2",
+          "lfc": 4.57,
+          "pct1": 0.259,
+          "pct2": 0.017
+        },
+        {
+          "gene": "CADPS",
+          "lfc": 4.32,
+          "pct1": 0.254,
+          "pct2": 0.019
+        },
+        {
+          "gene": "AREG",
+          "lfc": 3.84,
+          "pct1": 0.325,
+          "pct2": 0.049
+        },
+        {
+          "gene": "HPGDS",
+          "lfc": 3.7,
+          "pct1": 0.226,
+          "pct2": 0.025
+        },
+        {
+          "gene": "P2RX1",
+          "lfc": 3.38,
+          "pct1": 0.21,
+          "pct2": 0.028
+        },
+        {
+          "gene": "CRLF2",
+          "lfc": 3.28,
+          "pct1": 0.143,
+          "pct2": 0.021
+        },
+        {
+          "gene": "CTSG",
+          "lfc": 3.26,
+          "pct1": 0.14,
+          "pct2": 0.03
+        },
+        {
+          "gene": "LIF",
+          "lfc": 3.22,
+          "pct1": 0.256,
+          "pct2": 0.043
+        },
+        {
+          "gene": "IL18R1",
+          "lfc": 3.04,
+          "pct1": 0.201,
+          "pct2": 0.035
+        },
+        {
+          "gene": "HPGD",
+          "lfc": 2.96,
+          "pct1": 0.113,
+          "pct2": 0.019
+        },
+        {
+          "gene": "SLC24A3",
+          "lfc": 2.7,
+          "pct1": 0.113,
+          "pct2": 0.021
+        },
+        {
+          "gene": "PTGS1",
+          "lfc": 2.54,
+          "pct1": 0.186,
+          "pct2": 0.042
+        },
+        {
+          "gene": "GALC",
+          "lfc": 2.51,
+          "pct1": 0.272,
+          "pct2": 0.079
+        }
+      ]
+    },
+    "Mesothelial (MSLN+/UPK3B+)": {
+      "annotation": "transferred label",
+      "n_cells": 531,
+      "markers": [
+        {
+          "gene": "AGER",
+          "lfc": 1.96,
+          "pct1": 0.62,
+          "pct2": 0.102
+        },
+        {
+          "gene": "AQP4",
+          "lfc": 1.92,
+          "pct1": 0.54,
+          "pct2": 0.096
+        },
+        {
+          "gene": "KRT7",
+          "lfc": 1.88,
+          "pct1": 0.559,
+          "pct2": 0.104
+        },
+        {
+          "gene": "HOPX",
+          "lfc": 1.79,
+          "pct1": 0.62,
+          "pct2": 0.125
+        },
+        {
+          "gene": "NTM",
+          "lfc": 1.75,
+          "pct1": 0.269,
+          "pct2": 0.053
+        },
+        {
+          "gene": "TNNC1",
+          "lfc": 1.72,
+          "pct1": 0.328,
+          "pct2": 0.064
+        },
+        {
+          "gene": "CEACAM6",
+          "lfc": 1.71,
+          "pct1": 0.252,
+          "pct2": 0.047
+        },
+        {
+          "gene": "PCP4",
+          "lfc": 1.7,
+          "pct1": 0.185,
+          "pct2": 0.032
+        },
+        {
+          "gene": "COL14A1",
+          "lfc": 1.7,
+          "pct1": 0.337,
+          "pct2": 0.065
+        },
+        {
+          "gene": "KRT8",
+          "lfc": 1.69,
+          "pct1": 0.518,
+          "pct2": 0.115
+        },
+        {
+          "gene": "LUM",
+          "lfc": 1.63,
+          "pct1": 0.949,
+          "pct2": 0.335
+        },
+        {
+          "gene": "MMP7",
+          "lfc": 1.62,
+          "pct1": 0.258,
+          "pct2": 0.051
+        },
+        {
+          "gene": "CYP4B1",
+          "lfc": 1.56,
+          "pct1": 0.394,
+          "pct2": 0.074
+        },
+        {
+          "gene": "SFRP2",
+          "lfc": 1.54,
+          "pct1": 0.584,
+          "pct2": 0.151
+        },
+        {
+          "gene": "KRT19",
+          "lfc": 1.53,
+          "pct1": 0.343,
+          "pct2": 0.075
+        },
+        {
+          "gene": "ALDH1A3",
+          "lfc": 1.48,
+          "pct1": 0.258,
+          "pct2": 0.064
+        },
+        {
+          "gene": "MSLN",
+          "lfc": 1.47,
+          "pct1": 0.55,
+          "pct2": 0.111
+        },
+        {
+          "gene": "CXCL14",
+          "lfc": 1.45,
+          "pct1": 0.22,
+          "pct2": 0.052
+        },
+        {
+          "gene": "LTBP2",
+          "lfc": 1.43,
+          "pct1": 0.537,
+          "pct2": 0.137
+        },
+        {
+          "gene": "CDH11",
+          "lfc": 1.43,
+          "pct1": 0.418,
+          "pct2": 0.096
+        }
+      ]
+    },
+    "NK/gamma-delta T cells": {
+      "annotation": "transferred label",
+      "n_cells": 2457,
+      "markers": [
+        {
+          "gene": "GNLY",
+          "lfc": 4.72,
+          "pct1": 0.472,
+          "pct2": 0.054
+        },
+        {
+          "gene": "NCR1",
+          "lfc": 4.15,
+          "pct1": 0.229,
+          "pct2": 0.019
+        },
+        {
+          "gene": "TRDC",
+          "lfc": 3.85,
+          "pct1": 0.26,
+          "pct2": 0.027
+        },
+        {
+          "gene": "KLRC3",
+          "lfc": 3.76,
+          "pct1": 0.239,
+          "pct2": 0.026
+        },
+        {
+          "gene": "SH2D1B",
+          "lfc": 3.57,
+          "pct1": 0.134,
+          "pct2": 0.017
+        },
+        {
+          "gene": "NKG7",
+          "lfc": 3.41,
+          "pct1": 0.41,
+          "pct2": 0.062
+        },
+        {
+          "gene": "IL2RB",
+          "lfc": 3.34,
+          "pct1": 0.224,
+          "pct2": 0.031
+        },
+        {
+          "gene": "KLRF1",
+          "lfc": 3.32,
+          "pct1": 0.109,
+          "pct2": 0.018
+        },
+        {
+          "gene": "PTGDR",
+          "lfc": 3.27,
+          "pct1": 0.338,
+          "pct2": 0.057
+        },
+        {
+          "gene": "NCAM1",
+          "lfc": 3.23,
+          "pct1": 0.13,
+          "pct2": 0.021
+        },
+        {
+          "gene": "KLRD1",
+          "lfc": 3.21,
+          "pct1": 0.157,
+          "pct2": 0.024
+        },
+        {
+          "gene": "CTSW",
+          "lfc": 3.05,
+          "pct1": 0.253,
+          "pct2": 0.041
+        },
+        {
+          "gene": "TXK",
+          "lfc": 3.02,
+          "pct1": 0.106,
+          "pct2": 0.019
+        },
+        {
+          "gene": "KLRB1",
+          "lfc": 3,
+          "pct1": 0.201,
+          "pct2": 0.036
+        },
+        {
+          "gene": "PRF1",
+          "lfc": 2.91,
+          "pct1": 0.142,
+          "pct2": 0.025
+        },
+        {
+          "gene": "SAMD3",
+          "lfc": 2.81,
+          "pct1": 0.192,
+          "pct2": 0.035
+        },
+        {
+          "gene": "CD7",
+          "lfc": 2.63,
+          "pct1": 0.261,
+          "pct2": 0.06
+        },
+        {
+          "gene": "CD247",
+          "lfc": 2.6,
+          "pct1": 0.275,
+          "pct2": 0.062
+        },
+        {
+          "gene": "ABCB1",
+          "lfc": 2.55,
+          "pct1": 0.107,
+          "pct2": 0.025
+        },
+        {
+          "gene": "XCL1/2",
+          "lfc": 2.51,
+          "pct1": 0.149,
+          "pct2": 0.037
+        }
+      ]
+    },
+    "Naive/central-memory T cells": {
+      "annotation": "transferred label",
+      "n_cells": 17421,
+      "markers": [
+        {
+          "gene": "IL7R",
+          "lfc": 2.71,
+          "pct1": 0.438,
+          "pct2": 0.131
+        },
+        {
+          "gene": "ITK",
+          "lfc": 2.22,
+          "pct1": 0.172,
+          "pct2": 0.064
+        },
+        {
+          "gene": "TNFRSF25",
+          "lfc": 2.1,
+          "pct1": 0.146,
+          "pct2": 0.064
+        },
+        {
+          "gene": "CD6",
+          "lfc": 2.1,
+          "pct1": 0.133,
+          "pct2": 0.055
+        },
+        {
+          "gene": "CD28",
+          "lfc": 2.08,
+          "pct1": 0.167,
+          "pct2": 0.071
+        },
+        {
+          "gene": "TRBC1",
+          "lfc": 2.01,
+          "pct1": 0.281,
+          "pct2": 0.121
+        },
+        {
+          "gene": "CD247",
+          "lfc": 1.96,
+          "pct1": 0.14,
+          "pct2": 0.063
+        },
+        {
+          "gene": "INPP4B",
+          "lfc": 1.94,
+          "pct1": 0.122,
+          "pct2": 0.057
+        },
+        {
+          "gene": "CD2",
+          "lfc": 1.94,
+          "pct1": 0.236,
+          "pct2": 0.106
+        },
+        {
+          "gene": "CD3E",
+          "lfc": 1.89,
+          "pct1": 0.159,
+          "pct2": 0.072
+        },
+        {
+          "gene": "LCK",
+          "lfc": 1.86,
+          "pct1": 0.137,
+          "pct2": 0.065
+        },
+        {
+          "gene": "TRBC2",
+          "lfc": 1.84,
+          "pct1": 0.252,
+          "pct2": 0.115
+        },
+        {
+          "gene": "DGKA",
+          "lfc": 1.82,
+          "pct1": 0.181,
+          "pct2": 0.094
+        },
+        {
+          "gene": "TRAC",
+          "lfc": 1.78,
+          "pct1": 0.238,
+          "pct2": 0.119
+        },
+        {
+          "gene": "CD3D",
+          "lfc": 1.77,
+          "pct1": 0.184,
+          "pct2": 0.094
+        },
+        {
+          "gene": "CD5",
+          "lfc": 1.75,
+          "pct1": 0.162,
+          "pct2": 0.085
+        },
+        {
+          "gene": "NLRC3",
+          "lfc": 1.74,
+          "pct1": 0.11,
+          "pct2": 0.057
+        },
+        {
+          "gene": "ITGA4",
+          "lfc": 1.72,
+          "pct1": 0.218,
+          "pct2": 0.121
+        },
+        {
+          "gene": "STAT4",
+          "lfc": 1.71,
+          "pct1": 0.126,
+          "pct2": 0.069
+        },
+        {
+          "gene": "SELL",
+          "lfc": 1.71,
+          "pct1": 0.113,
+          "pct2": 0.061
+        }
+      ]
+    },
+    "PTB CD30⁺ granuloma effector T": {
+      "annotation": "transferred label",
+      "n_cells": 371,
+      "markers": [
+        {
+          "gene": "TNFRSF18",
+          "lfc": 2.79,
+          "pct1": 0.286,
+          "pct2": 0.044
+        },
+        {
+          "gene": "CCL4",
+          "lfc": 2.69,
+          "pct1": 0.307,
+          "pct2": 0.091
+        },
+        {
+          "gene": "CSF2",
+          "lfc": 2.67,
+          "pct1": 0.162,
+          "pct2": 0.031
+        },
+        {
+          "gene": "TNFRSF4",
+          "lfc": 2.6,
+          "pct1": 0.302,
+          "pct2": 0.064
+        },
+        {
+          "gene": "LTA",
+          "lfc": 2.57,
+          "pct1": 0.191,
+          "pct2": 0.037
+        },
+        {
+          "gene": "IFNG",
+          "lfc": 2.56,
+          "pct1": 0.121,
+          "pct2": 0.032
+        },
+        {
+          "gene": "LTB",
+          "lfc": 2.33,
+          "pct1": 0.423,
+          "pct2": 0.125
+        },
+        {
+          "gene": "CD69",
+          "lfc": 2.26,
+          "pct1": 0.329,
+          "pct2": 0.079
+        },
+        {
+          "gene": "TNFRSF25",
+          "lfc": 2.19,
+          "pct1": 0.253,
+          "pct2": 0.066
+        },
+        {
+          "gene": "GZMA",
+          "lfc": 2.18,
+          "pct1": 0.202,
+          "pct2": 0.041
+        },
+        {
+          "gene": "NKG7",
+          "lfc": 2.13,
+          "pct1": 0.283,
+          "pct2": 0.066
+        },
+        {
+          "gene": "CCL3",
+          "lfc": 2.13,
+          "pct1": 0.275,
+          "pct2": 0.084
+        },
+        {
+          "gene": "CD2",
+          "lfc": 2.12,
+          "pct1": 0.477,
+          "pct2": 0.108
+        },
+        {
+          "gene": "UBASH3A",
+          "lfc": 2.09,
+          "pct1": 0.178,
+          "pct2": 0.04
+        },
+        {
+          "gene": "CTLA4",
+          "lfc": 2.09,
+          "pct1": 0.173,
+          "pct2": 0.05
+        },
+        {
+          "gene": "CXCR6",
+          "lfc": 2.08,
+          "pct1": 0.216,
+          "pct2": 0.051
+        },
+        {
+          "gene": "TRBC1",
+          "lfc": 2.07,
+          "pct1": 0.501,
+          "pct2": 0.124
+        },
+        {
+          "gene": "CD6",
+          "lfc": 2.06,
+          "pct1": 0.253,
+          "pct2": 0.057
+        },
+        {
+          "gene": "LCK",
+          "lfc": 2.04,
+          "pct1": 0.291,
+          "pct2": 0.066
+        },
+        {
+          "gene": "GZMH",
+          "lfc": 2.04,
+          "pct1": 0.129,
+          "pct2": 0.035
+        }
+      ]
+    },
+    "PTB IL26⁺ Th17.1-like T": {
+      "annotation": "transferred label",
+      "n_cells": 11471,
+      "markers": [
+        {
+          "gene": "CD6",
+          "lfc": 2.4,
+          "pct1": 0.25,
+          "pct2": 0.052
+        },
+        {
+          "gene": "CXCR6",
+          "lfc": 2.31,
+          "pct1": 0.207,
+          "pct2": 0.047
+        },
+        {
+          "gene": "CD3E",
+          "lfc": 2.25,
+          "pct1": 0.297,
+          "pct2": 0.068
+        },
+        {
+          "gene": "GZMA",
+          "lfc": 2.22,
+          "pct1": 0.169,
+          "pct2": 0.038
+        },
+        {
+          "gene": "CD2",
+          "lfc": 2.22,
+          "pct1": 0.425,
+          "pct2": 0.101
+        },
+        {
+          "gene": "TRBC1",
+          "lfc": 2.12,
+          "pct1": 0.431,
+          "pct2": 0.117
+        },
+        {
+          "gene": "TRBC2",
+          "lfc": 2.09,
+          "pct1": 0.414,
+          "pct2": 0.111
+        },
+        {
+          "gene": "TRAC",
+          "lfc": 2.05,
+          "pct1": 0.413,
+          "pct2": 0.115
+        },
+        {
+          "gene": "CD69",
+          "lfc": 2.04,
+          "pct1": 0.274,
+          "pct2": 0.075
+        },
+        {
+          "gene": "ITK",
+          "lfc": 2.03,
+          "pct1": 0.253,
+          "pct2": 0.062
+        },
+        {
+          "gene": "CD5",
+          "lfc": 1.98,
+          "pct1": 0.286,
+          "pct2": 0.081
+        },
+        {
+          "gene": "LCK",
+          "lfc": 1.98,
+          "pct1": 0.241,
+          "pct2": 0.062
+        },
+        {
+          "gene": "TNFRSF25",
+          "lfc": 1.96,
+          "pct1": 0.215,
+          "pct2": 0.063
+        },
+        {
+          "gene": "CD96",
+          "lfc": 1.94,
+          "pct1": 0.215,
+          "pct2": 0.06
+        },
+        {
+          "gene": "CD3G",
+          "lfc": 1.93,
+          "pct1": 0.104,
+          "pct2": 0.028
+        },
+        {
+          "gene": "IL7R",
+          "lfc": 1.91,
+          "pct1": 0.419,
+          "pct2": 0.131
+        },
+        {
+          "gene": "CD3D",
+          "lfc": 1.85,
+          "pct1": 0.306,
+          "pct2": 0.091
+        },
+        {
+          "gene": "SLAMF1",
+          "lfc": 1.79,
+          "pct1": 0.176,
+          "pct2": 0.056
+        },
+        {
+          "gene": "UBASH3A",
+          "lfc": 1.78,
+          "pct1": 0.129,
+          "pct2": 0.038
+        },
+        {
+          "gene": "CCL5",
+          "lfc": 1.76,
+          "pct1": 0.441,
+          "pct2": 0.158
+        }
+      ]
+    },
+    "PTB MAIT17-like T": {
+      "annotation": "transferred label",
+      "n_cells": 953,
+      "markers": [
+        {
+          "gene": "IL7R",
+          "lfc": 2.5,
+          "pct1": 0.441,
+          "pct2": 0.137
+        },
+        {
+          "gene": "TRBC1",
+          "lfc": 2.02,
+          "pct1": 0.305,
+          "pct2": 0.124
+        },
+        {
+          "gene": "TNFRSF25",
+          "lfc": 1.96,
+          "pct1": 0.159,
+          "pct2": 0.066
+        },
+        {
+          "gene": "CD2",
+          "lfc": 1.87,
+          "pct1": 0.257,
+          "pct2": 0.108
+        },
+        {
+          "gene": "ITK",
+          "lfc": 1.82,
+          "pct1": 0.142,
+          "pct2": 0.067
+        },
+        {
+          "gene": "CD28",
+          "lfc": 1.8,
+          "pct1": 0.15,
+          "pct2": 0.073
+        },
+        {
+          "gene": "CD6",
+          "lfc": 1.77,
+          "pct1": 0.123,
+          "pct2": 0.057
+        },
+        {
+          "gene": "TRBC2",
+          "lfc": 1.75,
+          "pct1": 0.246,
+          "pct2": 0.117
+        },
+        {
+          "gene": "CD3E",
+          "lfc": 1.73,
+          "pct1": 0.153,
+          "pct2": 0.074
+        },
+        {
+          "gene": "CD96",
+          "lfc": 1.71,
+          "pct1": 0.128,
+          "pct2": 0.064
+        },
+        {
+          "gene": "CD247",
+          "lfc": 1.7,
+          "pct1": 0.135,
+          "pct2": 0.064
+        },
+        {
+          "gene": "LCK",
+          "lfc": 1.66,
+          "pct1": 0.133,
+          "pct2": 0.066
+        },
+        {
+          "gene": "STAT4",
+          "lfc": 1.66,
+          "pct1": 0.135,
+          "pct2": 0.07
+        },
+        {
+          "gene": "ZAP70",
+          "lfc": 1.61,
+          "pct1": 0.124,
+          "pct2": 0.068
+        },
+        {
+          "gene": "CD69",
+          "lfc": 1.59,
+          "pct1": 0.146,
+          "pct2": 0.079
+        },
+        {
+          "gene": "RASAL3",
+          "lfc": 1.56,
+          "pct1": 0.116,
+          "pct2": 0.073
+        },
+        {
+          "gene": "RASGRP1",
+          "lfc": 1.54,
+          "pct1": 0.126,
+          "pct2": 0.077
+        },
+        {
+          "gene": "PDE3B",
+          "lfc": 1.51,
+          "pct1": 0.112,
+          "pct2": 0.064
+        },
+        {
+          "gene": "GNLY",
+          "lfc": 1.51,
+          "pct1": 0.106,
+          "pct2": 0.059
+        },
+        {
+          "gene": "CD5",
+          "lfc": 1.51,
+          "pct1": 0.147,
+          "pct2": 0.086
+        }
+      ]
+    },
+    "PTB antigen-activated T": {
+      "annotation": "transferred label",
+      "n_cells": 209,
+      "markers": [
+        {
+          "gene": "IFNG",
+          "lfc": 4.47,
+          "pct1": 0.211,
+          "pct2": 0.032
+        },
+        {
+          "gene": "TNF",
+          "lfc": 4.3,
+          "pct1": 0.435,
+          "pct2": 0.053
+        },
+        {
+          "gene": "CCL4",
+          "lfc": 4.13,
+          "pct1": 0.325,
+          "pct2": 0.091
+        },
+        {
+          "gene": "EGR2",
+          "lfc": 3.69,
+          "pct1": 0.445,
+          "pct2": 0.071
+        },
+        {
+          "gene": "GZMB",
+          "lfc": 3.42,
+          "pct1": 0.115,
+          "pct2": 0.019
+        },
+        {
+          "gene": "CCL3",
+          "lfc": 3.29,
+          "pct1": 0.335,
+          "pct2": 0.085
+        },
+        {
+          "gene": "CSF2",
+          "lfc": 3.1,
+          "pct1": 0.134,
+          "pct2": 0.031
+        },
+        {
+          "gene": "LTA",
+          "lfc": 3.03,
+          "pct1": 0.172,
+          "pct2": 0.037
+        },
+        {
+          "gene": "CTLA4",
+          "lfc": 2.99,
+          "pct1": 0.182,
+          "pct2": 0.05
+        },
+        {
+          "gene": "NR4A2",
+          "lfc": 2.96,
+          "pct1": 0.311,
+          "pct2": 0.089
+        },
+        {
+          "gene": "CD69",
+          "lfc": 2.87,
+          "pct1": 0.359,
+          "pct2": 0.079
+        },
+        {
+          "gene": "NR4A3",
+          "lfc": 2.65,
+          "pct1": 0.335,
+          "pct2": 0.098
+        },
+        {
+          "gene": "ICOS",
+          "lfc": 2.58,
+          "pct1": 0.124,
+          "pct2": 0.035
+        },
+        {
+          "gene": "SH2D1A",
+          "lfc": 2.46,
+          "pct1": 0.134,
+          "pct2": 0.036
+        },
+        {
+          "gene": "IL2RB",
+          "lfc": 2.33,
+          "pct1": 0.115,
+          "pct2": 0.033
+        },
+        {
+          "gene": "IRF4",
+          "lfc": 2.3,
+          "pct1": 0.129,
+          "pct2": 0.036
+        },
+        {
+          "gene": "CXCR6",
+          "lfc": 2.26,
+          "pct1": 0.153,
+          "pct2": 0.051
+        },
+        {
+          "gene": "TNFRSF9",
+          "lfc": 2.22,
+          "pct1": 0.12,
+          "pct2": 0.048
+        },
+        {
+          "gene": "CTSW",
+          "lfc": 2.16,
+          "pct1": 0.129,
+          "pct2": 0.043
+        },
+        {
+          "gene": "CD28",
+          "lfc": 2.1,
+          "pct1": 0.201,
+          "pct2": 0.073
+        }
+      ]
+    },
+    "Plasma cell (FOSB+/PRDM1+, stress/AP-1)": {
+      "annotation": "transferred label",
+      "n_cells": 2396,
+      "markers": [
+        {
+          "gene": "JCHAIN",
+          "lfc": 3.79,
+          "pct1": 0.675,
+          "pct2": 0.106
+        },
+        {
+          "gene": "IGHM",
+          "lfc": 3.58,
+          "pct1": 0.424,
+          "pct2": 0.126
+        },
+        {
+          "gene": "IGHA1",
+          "lfc": 3.53,
+          "pct1": 0.415,
+          "pct2": 0.113
+        },
+        {
+          "gene": "IGKV4-1",
+          "lfc": 3.33,
+          "pct1": 0.149,
+          "pct2": 0.051
+        },
+        {
+          "gene": "TP53INP1",
+          "lfc": 3.21,
+          "pct1": 0.494,
+          "pct2": 0.093
+        },
+        {
+          "gene": "IGKC",
+          "lfc": 3.19,
+          "pct1": 0.837,
+          "pct2": 0.375
+        },
+        {
+          "gene": "PIM2",
+          "lfc": 3.17,
+          "pct1": 0.718,
+          "pct2": 0.15
+        },
+        {
+          "gene": "MZB1",
+          "lfc": 3.16,
+          "pct1": 0.56,
+          "pct2": 0.082
+        },
+        {
+          "gene": "IGLV6-57",
+          "lfc": 2.94,
+          "pct1": 0.111,
+          "pct2": 0.034
+        },
+        {
+          "gene": "IGLL5",
+          "lfc": 2.93,
+          "pct1": 0.559,
+          "pct2": 0.18
+        },
+        {
+          "gene": "IGHG1/2",
+          "lfc": 2.92,
+          "pct1": 0.786,
+          "pct2": 0.363
+        },
+        {
+          "gene": "IGLC1/2",
+          "lfc": 2.89,
+          "pct1": 0.5,
+          "pct2": 0.179
+        },
+        {
+          "gene": "IGLL1",
+          "lfc": 2.88,
+          "pct1": 0.513,
+          "pct2": 0.193
+        },
+        {
+          "gene": "POU2AF1",
+          "lfc": 2.82,
+          "pct1": 0.337,
+          "pct2": 0.056
+        },
+        {
+          "gene": "FCRL5",
+          "lfc": 2.78,
+          "pct1": 0.223,
+          "pct2": 0.035
+        },
+        {
+          "gene": "DERL3",
+          "lfc": 2.74,
+          "pct1": 0.425,
+          "pct2": 0.086
+        },
+        {
+          "gene": "PDK1",
+          "lfc": 2.69,
+          "pct1": 0.316,
+          "pct2": 0.06
+        },
+        {
+          "gene": "XBP1",
+          "lfc": 2.66,
+          "pct1": 0.529,
+          "pct2": 0.145
+        },
+        {
+          "gene": "GCDH",
+          "lfc": 2.58,
+          "pct1": 0.369,
+          "pct2": 0.091
+        },
+        {
+          "gene": "CTF1",
+          "lfc": 2.46,
+          "pct1": 0.24,
+          "pct2": 0.065
+        }
+      ]
+    },
+    "Plasma cell (IGHA1+/JCHAIN+, IgA)": {
+      "annotation": "transferred label",
+      "n_cells": 210,
+      "markers": [
+        {
+          "gene": "IGHD",
+          "lfc": 4.8,
+          "pct1": 0.114,
+          "pct2": 0.024
+        },
+        {
+          "gene": "IGHA1",
+          "lfc": 4.09,
+          "pct1": 0.362,
+          "pct2": 0.116
+        },
+        {
+          "gene": "IGHM",
+          "lfc": 4.04,
+          "pct1": 0.367,
+          "pct2": 0.129
+        },
+        {
+          "gene": "JCHAIN",
+          "lfc": 3.85,
+          "pct1": 0.762,
+          "pct2": 0.112
+        },
+        {
+          "gene": "MZB1",
+          "lfc": 3.73,
+          "pct1": 0.557,
+          "pct2": 0.087
+        },
+        {
+          "gene": "IGKC",
+          "lfc": 3.6,
+          "pct1": 0.814,
+          "pct2": 0.38
+        },
+        {
+          "gene": "IGLC1/2",
+          "lfc": 3.52,
+          "pct1": 0.514,
+          "pct2": 0.183
+        },
+        {
+          "gene": "IGLL5",
+          "lfc": 3.43,
+          "pct1": 0.519,
+          "pct2": 0.184
+        },
+        {
+          "gene": "IGKV4-1",
+          "lfc": 3.35,
+          "pct1": 0.143,
+          "pct2": 0.052
+        },
+        {
+          "gene": "IGLL1",
+          "lfc": 3.28,
+          "pct1": 0.51,
+          "pct2": 0.196
+        },
+        {
+          "gene": "DERL3",
+          "lfc": 3.22,
+          "pct1": 0.395,
+          "pct2": 0.089
+        },
+        {
+          "gene": "POU2AF1",
+          "lfc": 3.11,
+          "pct1": 0.248,
+          "pct2": 0.059
+        },
+        {
+          "gene": "IGHG1/2",
+          "lfc": 3.08,
+          "pct1": 0.69,
+          "pct2": 0.368
+        },
+        {
+          "gene": "PIM2",
+          "lfc": 2.96,
+          "pct1": 0.676,
+          "pct2": 0.156
+        },
+        {
+          "gene": "XBP1",
+          "lfc": 2.88,
+          "pct1": 0.49,
+          "pct2": 0.149
+        },
+        {
+          "gene": "CTF1",
+          "lfc": 2.86,
+          "pct1": 0.224,
+          "pct2": 0.066
+        },
+        {
+          "gene": "FKBP11",
+          "lfc": 2.78,
+          "pct1": 0.238,
+          "pct2": 0.076
+        },
+        {
+          "gene": "TP53INP1",
+          "lfc": 2.73,
+          "pct1": 0.324,
+          "pct2": 0.097
+        },
+        {
+          "gene": "HERPUD1",
+          "lfc": 2.57,
+          "pct1": 0.481,
+          "pct2": 0.191
+        },
+        {
+          "gene": "SEC11C",
+          "lfc": 2.56,
+          "pct1": 0.21,
+          "pct2": 0.074
+        }
+      ]
+    },
+    "Plasma cell (IGHG3+/IGHG1+, IgG)": {
+      "annotation": "transferred label",
+      "n_cells": 1004,
+      "markers": [
+        {
+          "gene": "IGHG1/2",
+          "lfc": 3.63,
+          "pct1": 0.796,
+          "pct2": 0.366
+        },
+        {
+          "gene": "IGLC1/2",
+          "lfc": 3.42,
+          "pct1": 0.455,
+          "pct2": 0.182
+        },
+        {
+          "gene": "IGKC",
+          "lfc": 3.37,
+          "pct1": 0.754,
+          "pct2": 0.379
+        },
+        {
+          "gene": "IGKV4-1",
+          "lfc": 3.3,
+          "pct1": 0.114,
+          "pct2": 0.051
+        },
+        {
+          "gene": "IGLL5",
+          "lfc": 3.29,
+          "pct1": 0.496,
+          "pct2": 0.183
+        },
+        {
+          "gene": "IGLL1",
+          "lfc": 3.16,
+          "pct1": 0.462,
+          "pct2": 0.195
+        },
+        {
+          "gene": "PIM2",
+          "lfc": 3.12,
+          "pct1": 0.552,
+          "pct2": 0.155
+        },
+        {
+          "gene": "GCDH",
+          "lfc": 3.09,
+          "pct1": 0.351,
+          "pct2": 0.093
+        },
+        {
+          "gene": "CTF1",
+          "lfc": 3,
+          "pct1": 0.214,
+          "pct2": 0.066
+        },
+        {
+          "gene": "MZB1",
+          "lfc": 2.99,
+          "pct1": 0.363,
+          "pct2": 0.086
+        },
+        {
+          "gene": "TP53INP1",
+          "lfc": 2.88,
+          "pct1": 0.289,
+          "pct2": 0.097
+        },
+        {
+          "gene": "PDK1",
+          "lfc": 2.76,
+          "pct1": 0.169,
+          "pct2": 0.063
+        },
+        {
+          "gene": "FCRL5",
+          "lfc": 2.75,
+          "pct1": 0.107,
+          "pct2": 0.037
+        },
+        {
+          "gene": "XBP1",
+          "lfc": 2.65,
+          "pct1": 0.371,
+          "pct2": 0.149
+        },
+        {
+          "gene": "IGHA1",
+          "lfc": 2.54,
+          "pct1": 0.197,
+          "pct2": 0.116
+        },
+        {
+          "gene": "POU2AF1",
+          "lfc": 2.49,
+          "pct1": 0.161,
+          "pct2": 0.059
+        },
+        {
+          "gene": "DERL3",
+          "lfc": 2.45,
+          "pct1": 0.217,
+          "pct2": 0.089
+        },
+        {
+          "gene": "IGHM",
+          "lfc": 2.38,
+          "pct1": 0.184,
+          "pct2": 0.129
+        },
+        {
+          "gene": "AQP7",
+          "lfc": 2.36,
+          "pct1": 0.151,
+          "pct2": 0.065
+        },
+        {
+          "gene": "JCHAIN",
+          "lfc": 2.36,
+          "pct1": 0.36,
+          "pct2": 0.111
+        }
+      ]
+    },
+    "Plasma cell (SDC1+/IRF4+, high-RNA UPR-active)": {
+      "annotation": "transferred label",
+      "n_cells": 10498,
+      "markers": [
+        {
+          "gene": "MZB1",
+          "lfc": 3.91,
+          "pct1": 0.721,
+          "pct2": 0.071
+        },
+        {
+          "gene": "JCHAIN",
+          "lfc": 3.9,
+          "pct1": 0.681,
+          "pct2": 0.099
+        },
+        {
+          "gene": "PIM2",
+          "lfc": 3.89,
+          "pct1": 0.855,
+          "pct2": 0.139
+        },
+        {
+          "gene": "IGHV1-69",
+          "lfc": 3.78,
+          "pct1": 0.113,
+          "pct2": 0.027
+        },
+        {
+          "gene": "IGHM",
+          "lfc": 3.74,
+          "pct1": 0.392,
+          "pct2": 0.122
+        },
+        {
+          "gene": "IGHG1/2",
+          "lfc": 3.69,
+          "pct1": 0.883,
+          "pct2": 0.355
+        },
+        {
+          "gene": "IGKV4-1",
+          "lfc": 3.68,
+          "pct1": 0.171,
+          "pct2": 0.049
+        },
+        {
+          "gene": "TP53INP1",
+          "lfc": 3.66,
+          "pct1": 0.598,
+          "pct2": 0.085
+        },
+        {
+          "gene": "IGKC",
+          "lfc": 3.64,
+          "pct1": 0.884,
+          "pct2": 0.368
+        },
+        {
+          "gene": "IGHA1",
+          "lfc": 3.57,
+          "pct1": 0.425,
+          "pct2": 0.109
+        },
+        {
+          "gene": "IGLL1",
+          "lfc": 3.53,
+          "pct1": 0.588,
+          "pct2": 0.187
+        },
+        {
+          "gene": "IGLL5",
+          "lfc": 3.51,
+          "pct1": 0.677,
+          "pct2": 0.172
+        },
+        {
+          "gene": "GCDH",
+          "lfc": 3.49,
+          "pct1": 0.556,
+          "pct2": 0.083
+        },
+        {
+          "gene": "IGLC1/2",
+          "lfc": 3.48,
+          "pct1": 0.577,
+          "pct2": 0.173
+        },
+        {
+          "gene": "DERL3",
+          "lfc": 3.41,
+          "pct1": 0.546,
+          "pct2": 0.078
+        },
+        {
+          "gene": "PDK1",
+          "lfc": 3.26,
+          "pct1": 0.414,
+          "pct2": 0.055
+        },
+        {
+          "gene": "FCRL5",
+          "lfc": 3.2,
+          "pct1": 0.271,
+          "pct2": 0.031
+        },
+        {
+          "gene": "IGLV6-57",
+          "lfc": 3.17,
+          "pct1": 0.142,
+          "pct2": 0.032
+        },
+        {
+          "gene": "POU2AF1",
+          "lfc": 3.16,
+          "pct1": 0.393,
+          "pct2": 0.051
+        },
+        {
+          "gene": "XBP1",
+          "lfc": 3.12,
+          "pct1": 0.664,
+          "pct2": 0.137
+        }
+      ]
+    },
+    "Proliferating": {
+      "annotation": "transferred label",
+      "n_cells": 26742,
+      "markers": [
+        {
+          "gene": "H3C2",
+          "lfc": 2.91,
+          "pct1": 0.195,
+          "pct2": 0.052
+        },
+        {
+          "gene": "RRM2",
+          "lfc": 2.48,
+          "pct1": 0.118,
+          "pct2": 0.023
+        },
+        {
+          "gene": "TOP2A",
+          "lfc": 2.23,
+          "pct1": 0.106,
+          "pct2": 0.024
+        },
+        {
+          "gene": "H3C10",
+          "lfc": 2.2,
+          "pct1": 0.244,
+          "pct2": 0.081
+        },
+        {
+          "gene": "H3C8",
+          "lfc": 2.01,
+          "pct1": 0.234,
+          "pct2": 0.093
+        },
+        {
+          "gene": "CENPF",
+          "lfc": 1.86,
+          "pct1": 0.1,
+          "pct2": 0.027
+        },
+        {
+          "gene": "HMGB2",
+          "lfc": 1.72,
+          "pct1": 0.293,
+          "pct2": 0.094
+        },
+        {
+          "gene": "UBE2C",
+          "lfc": 1.63,
+          "pct1": 0.136,
+          "pct2": 0.045
+        },
+        {
+          "gene": "LMNB1",
+          "lfc": 1.54,
+          "pct1": 0.145,
+          "pct2": 0.046
+        },
+        {
+          "gene": "H2BC5",
+          "lfc": 1.43,
+          "pct1": 0.574,
+          "pct2": 0.305
+        },
+        {
+          "gene": "PTTG1",
+          "lfc": 1.42,
+          "pct1": 0.131,
+          "pct2": 0.044
+        },
+        {
+          "gene": "H4C3",
+          "lfc": 1.39,
+          "pct1": 0.201,
+          "pct2": 0.091
+        },
+        {
+          "gene": "GZMA",
+          "lfc": 1.37,
+          "pct1": 0.133,
+          "pct2": 0.039
+        },
+        {
+          "gene": "STMN1",
+          "lfc": 1.32,
+          "pct1": 0.189,
+          "pct2": 0.077
+        },
+        {
+          "gene": "TK1",
+          "lfc": 1.3,
+          "pct1": 0.112,
+          "pct2": 0.041
+        },
+        {
+          "gene": "CD5",
+          "lfc": 1.26,
+          "pct1": 0.236,
+          "pct2": 0.083
+        },
+        {
+          "gene": "CORO1A",
+          "lfc": 1.25,
+          "pct1": 0.484,
+          "pct2": 0.189
+        },
+        {
+          "gene": "TRBC2",
+          "lfc": 1.24,
+          "pct1": 0.326,
+          "pct2": 0.113
+        },
+        {
+          "gene": "CD2",
+          "lfc": 1.23,
+          "pct1": 0.314,
+          "pct2": 0.104
+        },
+        {
+          "gene": "CD3E",
+          "lfc": 1.22,
+          "pct1": 0.221,
+          "pct2": 0.07
+        }
+      ]
+    },
+    "SMC/Pericyte": {
+      "annotation": "transferred label",
+      "n_cells": 32228,
+      "markers": [
+        {
+          "gene": "NOTCH3",
+          "lfc": 3.33,
+          "pct1": 0.33,
+          "pct2": 0.068
+        },
+        {
+          "gene": "COX4I2",
+          "lfc": 3.3,
+          "pct1": 0.115,
+          "pct2": 0.017
+        },
+        {
+          "gene": "PDGFRB",
+          "lfc": 3.19,
+          "pct1": 0.332,
+          "pct2": 0.075
+        },
+        {
+          "gene": "RGS5",
+          "lfc": 3.01,
+          "pct1": 0.384,
+          "pct2": 0.076
+        },
+        {
+          "gene": "HIGD1B",
+          "lfc": 2.89,
+          "pct1": 0.183,
+          "pct2": 0.037
+        },
+        {
+          "gene": "LAMC3",
+          "lfc": 2.84,
+          "pct1": 0.127,
+          "pct2": 0.028
+        },
+        {
+          "gene": "MYH11",
+          "lfc": 2.68,
+          "pct1": 0.19,
+          "pct2": 0.064
+        },
+        {
+          "gene": "COL5A3",
+          "lfc": 2.67,
+          "pct1": 0.125,
+          "pct2": 0.028
+        },
+        {
+          "gene": "HEYL",
+          "lfc": 2.66,
+          "pct1": 0.198,
+          "pct2": 0.047
+        },
+        {
+          "gene": "NID1",
+          "lfc": 2.63,
+          "pct1": 0.215,
+          "pct2": 0.054
+        },
+        {
+          "gene": "PTN",
+          "lfc": 2.62,
+          "pct1": 0.13,
+          "pct2": 0.031
+        },
+        {
+          "gene": "GJC1",
+          "lfc": 2.57,
+          "pct1": 0.139,
+          "pct2": 0.032
+        },
+        {
+          "gene": "CARMN",
+          "lfc": 2.49,
+          "pct1": 0.121,
+          "pct2": 0.035
+        },
+        {
+          "gene": "LHFPL6",
+          "lfc": 2.44,
+          "pct1": 0.274,
+          "pct2": 0.079
+        },
+        {
+          "gene": "NDUFA4L2",
+          "lfc": 2.35,
+          "pct1": 0.147,
+          "pct2": 0.041
+        },
+        {
+          "gene": "COL18A1",
+          "lfc": 2.26,
+          "pct1": 0.388,
+          "pct2": 0.158
+        },
+        {
+          "gene": "GUCY1A2",
+          "lfc": 2.2,
+          "pct1": 0.16,
+          "pct2": 0.047
+        },
+        {
+          "gene": "COL4A1",
+          "lfc": 2.18,
+          "pct1": 0.398,
+          "pct2": 0.15
+        },
+        {
+          "gene": "MCAM",
+          "lfc": 2.15,
+          "pct1": 0.176,
+          "pct2": 0.048
+        },
+        {
+          "gene": "COL4A2",
+          "lfc": 2.12,
+          "pct1": 0.412,
+          "pct2": 0.163
+        }
+      ]
+    },
+    "SPP1⁺ macrophages": {
+      "annotation": "transferred label",
+      "n_cells": 23611,
+      "markers": [
+        {
+          "gene": "CHI3L1",
+          "lfc": 3.47,
+          "pct1": 0.736,
+          "pct2": 0.147
+        },
+        {
+          "gene": "MMP12",
+          "lfc": 3.2,
+          "pct1": 0.29,
+          "pct2": 0.038
+        },
+        {
+          "gene": "FBP1",
+          "lfc": 3.06,
+          "pct1": 0.527,
+          "pct2": 0.095
+        },
+        {
+          "gene": "SPP1",
+          "lfc": 3,
+          "pct1": 0.563,
+          "pct2": 0.091
+        },
+        {
+          "gene": "MARCO",
+          "lfc": 2.85,
+          "pct1": 0.584,
+          "pct2": 0.106
+        },
+        {
+          "gene": "MMP9",
+          "lfc": 2.8,
+          "pct1": 0.618,
+          "pct2": 0.099
+        },
+        {
+          "gene": "CHIT1",
+          "lfc": 2.8,
+          "pct1": 0.487,
+          "pct2": 0.117
+        },
+        {
+          "gene": "LYZ",
+          "lfc": 2.63,
+          "pct1": 0.979,
+          "pct2": 0.446
+        },
+        {
+          "gene": "LILRB4",
+          "lfc": 2.5,
+          "pct1": 0.491,
+          "pct2": 0.099
+        },
+        {
+          "gene": "HSD11B1",
+          "lfc": 2.46,
+          "pct1": 0.277,
+          "pct2": 0.044
+        },
+        {
+          "gene": "MT1G",
+          "lfc": 2.37,
+          "pct1": 0.226,
+          "pct2": 0.061
+        },
+        {
+          "gene": "CLEC5A",
+          "lfc": 2.28,
+          "pct1": 0.127,
+          "pct2": 0.022
+        },
+        {
+          "gene": "ITGAM",
+          "lfc": 2.26,
+          "pct1": 0.287,
+          "pct2": 0.054
+        },
+        {
+          "gene": "CYBB",
+          "lfc": 2.24,
+          "pct1": 0.51,
+          "pct2": 0.118
+        },
+        {
+          "gene": "CTSB",
+          "lfc": 2.09,
+          "pct1": 0.951,
+          "pct2": 0.497
+        },
+        {
+          "gene": "NCF2",
+          "lfc": 2.05,
+          "pct1": 0.383,
+          "pct2": 0.089
+        },
+        {
+          "gene": "MT1H",
+          "lfc": 2.03,
+          "pct1": 0.172,
+          "pct2": 0.047
+        },
+        {
+          "gene": "CLEC4E",
+          "lfc": 2.02,
+          "pct1": 0.215,
+          "pct2": 0.04
+        },
+        {
+          "gene": "ITGB2",
+          "lfc": 2.01,
+          "pct1": 0.705,
+          "pct2": 0.242
+        },
+        {
+          "gene": "NR1H3",
+          "lfc": 2.01,
+          "pct1": 0.302,
+          "pct2": 0.074
+        }
+      ]
+    },
+    "Secretory club/goblet (SCGB1A1+ MUC5B+)": {
+      "annotation": "transferred label",
+      "n_cells": 986,
+      "markers": [
+        {
+          "gene": "SCGB1A1",
+          "lfc": 6.87,
+          "pct1": 0.559,
+          "pct2": 0.046
+        },
+        {
+          "gene": "SCGB3A1",
+          "lfc": 5.2,
+          "pct1": 0.863,
+          "pct2": 0.145
+        },
+        {
+          "gene": "LCN2",
+          "lfc": 4.75,
+          "pct1": 0.591,
+          "pct2": 0.042
+        },
+        {
+          "gene": "SAA1",
+          "lfc": 4.58,
+          "pct1": 0.614,
+          "pct2": 0.035
+        },
+        {
+          "gene": "LTF",
+          "lfc": 4.33,
+          "pct1": 0.671,
+          "pct2": 0.072
+        },
+        {
+          "gene": "SLPI",
+          "lfc": 4.33,
+          "pct1": 0.836,
+          "pct2": 0.116
+        },
+        {
+          "gene": "PIGR",
+          "lfc": 4.27,
+          "pct1": 0.765,
+          "pct2": 0.08
+        },
+        {
+          "gene": "AGR2",
+          "lfc": 3.85,
+          "pct1": 0.621,
+          "pct2": 0.058
+        },
+        {
+          "gene": "MUC4",
+          "lfc": 3.51,
+          "pct1": 0.419,
+          "pct2": 0.035
+        },
+        {
+          "gene": "CXCL1",
+          "lfc": 3.48,
+          "pct1": 0.394,
+          "pct2": 0.039
+        },
+        {
+          "gene": "CEACAM6",
+          "lfc": 3.29,
+          "pct1": 0.446,
+          "pct2": 0.046
+        },
+        {
+          "gene": "CFB",
+          "lfc": 3.19,
+          "pct1": 0.507,
+          "pct2": 0.082
+        },
+        {
+          "gene": "KLK11",
+          "lfc": 3.07,
+          "pct1": 0.258,
+          "pct2": 0.023
+        },
+        {
+          "gene": "CLU",
+          "lfc": 3.01,
+          "pct1": 0.506,
+          "pct2": 0.071
+        },
+        {
+          "gene": "S100P",
+          "lfc": 2.96,
+          "pct1": 0.285,
+          "pct2": 0.032
+        },
+        {
+          "gene": "KRT19",
+          "lfc": 2.93,
+          "pct1": 0.502,
+          "pct2": 0.073
+        },
+        {
+          "gene": "TFF3",
+          "lfc": 2.93,
+          "pct1": 0.326,
+          "pct2": 0.039
+        },
+        {
+          "gene": "CXCL8",
+          "lfc": 2.93,
+          "pct1": 0.348,
+          "pct2": 0.047
+        },
+        {
+          "gene": "SERPINA3",
+          "lfc": 2.9,
+          "pct1": 0.244,
+          "pct2": 0.023
+        },
+        {
+          "gene": "SLC4A4",
+          "lfc": 2.88,
+          "pct1": 0.285,
+          "pct2": 0.028
+        }
+      ]
+    },
+    "Subpleural-like fibroblast (WT1+/HAS1+, IEG-high)": {
+      "annotation": "transferred label",
+      "n_cells": 11931,
+      "markers": [
+        {
+          "gene": "COL14A1",
+          "lfc": 3.02,
+          "pct1": 0.499,
+          "pct2": 0.055
+        },
+        {
+          "gene": "MEG3",
+          "lfc": 2.96,
+          "pct1": 0.432,
+          "pct2": 0.049
+        },
+        {
+          "gene": "THBS2",
+          "lfc": 2.87,
+          "pct1": 0.792,
+          "pct2": 0.133
+        },
+        {
+          "gene": "COL1A1",
+          "lfc": 2.62,
+          "pct1": 0.994,
+          "pct2": 0.434
+        },
+        {
+          "gene": "COL1A2",
+          "lfc": 2.61,
+          "pct1": 0.979,
+          "pct2": 0.319
+        },
+        {
+          "gene": "MMP19",
+          "lfc": 2.6,
+          "pct1": 0.48,
+          "pct2": 0.082
+        },
+        {
+          "gene": "THBS1",
+          "lfc": 2.59,
+          "pct1": 0.817,
+          "pct2": 0.204
+        },
+        {
+          "gene": "SERPINE1",
+          "lfc": 2.58,
+          "pct1": 0.577,
+          "pct2": 0.114
+        },
+        {
+          "gene": "COL16A1",
+          "lfc": 2.56,
+          "pct1": 0.507,
+          "pct2": 0.075
+        },
+        {
+          "gene": "CDH11",
+          "lfc": 2.52,
+          "pct1": 0.547,
+          "pct2": 0.086
+        },
+        {
+          "gene": "COL5A1",
+          "lfc": 2.5,
+          "pct1": 0.543,
+          "pct2": 0.086
+        },
+        {
+          "gene": "COL3A1",
+          "lfc": 2.48,
+          "pct1": 0.972,
+          "pct2": 0.312
+        },
+        {
+          "gene": "WT1",
+          "lfc": 2.47,
+          "pct1": 0.192,
+          "pct2": 0.026
+        },
+        {
+          "gene": "COL6A3",
+          "lfc": 2.42,
+          "pct1": 0.899,
+          "pct2": 0.218
+        },
+        {
+          "gene": "ALDH1A3",
+          "lfc": 2.41,
+          "pct1": 0.327,
+          "pct2": 0.058
+        },
+        {
+          "gene": "CCN1",
+          "lfc": 2.38,
+          "pct1": 0.622,
+          "pct2": 0.142
+        },
+        {
+          "gene": "LUM",
+          "lfc": 2.38,
+          "pct1": 0.959,
+          "pct2": 0.321
+        },
+        {
+          "gene": "PTGIS",
+          "lfc": 2.37,
+          "pct1": 0.453,
+          "pct2": 0.074
+        },
+        {
+          "gene": "COL5A2",
+          "lfc": 2.34,
+          "pct1": 0.585,
+          "pct2": 0.101
+        },
+        {
+          "gene": "C7",
+          "lfc": 2.29,
+          "pct1": 0.483,
+          "pct2": 0.087
+        }
+      ]
+    },
+    "T-CTL/NK/GD": {
+      "annotation": "transferred label",
+      "n_cells": 1803,
+      "markers": [
+        {
+          "gene": "GNLY",
+          "lfc": 3.72,
+          "pct1": 0.347,
+          "pct2": 0.057
+        },
+        {
+          "gene": "NKG7",
+          "lfc": 2.85,
+          "pct1": 0.328,
+          "pct2": 0.064
+        },
+        {
+          "gene": "PRF1",
+          "lfc": 2.7,
+          "pct1": 0.119,
+          "pct2": 0.025
+        },
+        {
+          "gene": "TRDC",
+          "lfc": 2.67,
+          "pct1": 0.131,
+          "pct2": 0.029
+        },
+        {
+          "gene": "SAMD3",
+          "lfc": 2.6,
+          "pct1": 0.185,
+          "pct2": 0.036
+        },
+        {
+          "gene": "KLRC3",
+          "lfc": 2.54,
+          "pct1": 0.126,
+          "pct2": 0.027
+        },
+        {
+          "gene": "GZMA",
+          "lfc": 2.37,
+          "pct1": 0.181,
+          "pct2": 0.04
+        },
+        {
+          "gene": "PTGDR",
+          "lfc": 2.34,
+          "pct1": 0.247,
+          "pct2": 0.059
+        },
+        {
+          "gene": "KLRD1",
+          "lfc": 2.31,
+          "pct1": 0.1,
+          "pct2": 0.025
+        },
+        {
+          "gene": "GZMH",
+          "lfc": 2.29,
+          "pct1": 0.13,
+          "pct2": 0.034
+        },
+        {
+          "gene": "CTSW",
+          "lfc": 2.27,
+          "pct1": 0.176,
+          "pct2": 0.042
+        },
+        {
+          "gene": "CCL5",
+          "lfc": 2.27,
+          "pct1": 0.562,
+          "pct2": 0.161
+        },
+        {
+          "gene": "KLRG1",
+          "lfc": 2.21,
+          "pct1": 0.166,
+          "pct2": 0.039
+        },
+        {
+          "gene": "CD247",
+          "lfc": 2.2,
+          "pct1": 0.248,
+          "pct2": 0.063
+        },
+        {
+          "gene": "TARP",
+          "lfc": 2.09,
+          "pct1": 0.146,
+          "pct2": 0.045
+        },
+        {
+          "gene": "IL2RB",
+          "lfc": 2.04,
+          "pct1": 0.121,
+          "pct2": 0.033
+        },
+        {
+          "gene": "ADGRG1",
+          "lfc": 2.02,
+          "pct1": 0.165,
+          "pct2": 0.066
+        },
+        {
+          "gene": "GZMK",
+          "lfc": 2.01,
+          "pct1": 0.18,
+          "pct2": 0.051
+        },
+        {
+          "gene": "KLRK1",
+          "lfc": 2.01,
+          "pct1": 0.125,
+          "pct2": 0.035
+        },
+        {
+          "gene": "SH2D1A",
+          "lfc": 2,
+          "pct1": 0.116,
+          "pct2": 0.035
+        }
+      ]
+    },
+    "TREM2⁺ macrophages": {
+      "annotation": "transferred label",
+      "n_cells": 39277,
+      "markers": [
+        {
+          "gene": "CHIT1",
+          "lfc": 3.54,
+          "pct1": 0.61,
+          "pct2": 0.114
+        },
+        {
+          "gene": "CCL18",
+          "lfc": 3.26,
+          "pct1": 0.459,
+          "pct2": 0.075
+        },
+        {
+          "gene": "APOC1",
+          "lfc": 3.18,
+          "pct1": 0.928,
+          "pct2": 0.276
+        },
+        {
+          "gene": "GPNMB",
+          "lfc": 3.1,
+          "pct1": 0.71,
+          "pct2": 0.131
+        },
+        {
+          "gene": "LIPA",
+          "lfc": 3,
+          "pct1": 0.752,
+          "pct2": 0.173
+        },
+        {
+          "gene": "APOE",
+          "lfc": 2.94,
+          "pct1": 0.982,
+          "pct2": 0.429
+        },
+        {
+          "gene": "CTSD",
+          "lfc": 2.84,
+          "pct1": 0.969,
+          "pct2": 0.449
+        },
+        {
+          "gene": "FUCA1",
+          "lfc": 2.68,
+          "pct1": 0.555,
+          "pct2": 0.113
+        },
+        {
+          "gene": "ACP5",
+          "lfc": 2.58,
+          "pct1": 0.616,
+          "pct2": 0.132
+        },
+        {
+          "gene": "NPL",
+          "lfc": 2.47,
+          "pct1": 0.429,
+          "pct2": 0.082
+        },
+        {
+          "gene": "CYP27A1",
+          "lfc": 2.45,
+          "pct1": 0.617,
+          "pct2": 0.151
+        },
+        {
+          "gene": "PLA2G7",
+          "lfc": 2.42,
+          "pct1": 0.391,
+          "pct2": 0.074
+        },
+        {
+          "gene": "CTSZ",
+          "lfc": 2.4,
+          "pct1": 0.843,
+          "pct2": 0.305
+        },
+        {
+          "gene": "PSAP",
+          "lfc": 2.36,
+          "pct1": 0.97,
+          "pct2": 0.558
+        },
+        {
+          "gene": "TREM2",
+          "lfc": 2.35,
+          "pct1": 0.168,
+          "pct2": 0.029
+        },
+        {
+          "gene": "FABP3",
+          "lfc": 2.35,
+          "pct1": 0.238,
+          "pct2": 0.043
+        },
+        {
+          "gene": "LGMN",
+          "lfc": 2.3,
+          "pct1": 0.594,
+          "pct2": 0.155
+        },
+        {
+          "gene": "C1QB",
+          "lfc": 2.28,
+          "pct1": 0.737,
+          "pct2": 0.203
+        },
+        {
+          "gene": "SLC1A3",
+          "lfc": 2.25,
+          "pct1": 0.473,
+          "pct2": 0.099
+        },
+        {
+          "gene": "GM2A",
+          "lfc": 2.22,
+          "pct1": 0.625,
+          "pct2": 0.173
+        }
+      ]
+    },
+    "Tregs": {
+      "annotation": "transferred label",
+      "n_cells": 3497,
+      "markers": [
+        {
+          "gene": "FOXP3",
+          "lfc": 4.23,
+          "pct1": 0.402,
+          "pct2": 0.038
+        },
+        {
+          "gene": "CTLA4",
+          "lfc": 4.22,
+          "pct1": 0.439,
+          "pct2": 0.044
+        },
+        {
+          "gene": "IL2RA",
+          "lfc": 3.8,
+          "pct1": 0.276,
+          "pct2": 0.035
+        },
+        {
+          "gene": "TNFRSF18",
+          "lfc": 3.23,
+          "pct1": 0.241,
+          "pct2": 0.041
+        },
+        {
+          "gene": "TIGIT",
+          "lfc": 3.09,
+          "pct1": 0.401,
+          "pct2": 0.073
+        },
+        {
+          "gene": "TNFRSF4",
+          "lfc": 3.03,
+          "pct1": 0.287,
+          "pct2": 0.06
+        },
+        {
+          "gene": "ICOS",
+          "lfc": 2.99,
+          "pct1": 0.186,
+          "pct2": 0.032
+        },
+        {
+          "gene": "TNFRSF9",
+          "lfc": 2.77,
+          "pct1": 0.201,
+          "pct2": 0.045
+        },
+        {
+          "gene": "TBC1D4",
+          "lfc": 2.67,
+          "pct1": 0.242,
+          "pct2": 0.058
+        },
+        {
+          "gene": "IL2RB",
+          "lfc": 2.52,
+          "pct1": 0.15,
+          "pct2": 0.032
+        },
+        {
+          "gene": "BATF",
+          "lfc": 2.47,
+          "pct1": 0.189,
+          "pct2": 0.048
+        },
+        {
+          "gene": "IKZF2",
+          "lfc": 2.47,
+          "pct1": 0.12,
+          "pct2": 0.034
+        },
+        {
+          "gene": "TRBC1",
+          "lfc": 2.46,
+          "pct1": 0.409,
+          "pct2": 0.12
+        },
+        {
+          "gene": "SLAMF1",
+          "lfc": 2.34,
+          "pct1": 0.211,
+          "pct2": 0.056
+        },
+        {
+          "gene": "CD28",
+          "lfc": 2.32,
+          "pct1": 0.265,
+          "pct2": 0.07
+        },
+        {
+          "gene": "IL1R2",
+          "lfc": 2.32,
+          "pct1": 0.108,
+          "pct2": 0.031
+        },
+        {
+          "gene": "TRAC",
+          "lfc": 2.28,
+          "pct1": 0.401,
+          "pct2": 0.117
+        },
+        {
+          "gene": "LTB",
+          "lfc": 2.26,
+          "pct1": 0.38,
+          "pct2": 0.121
+        },
+        {
+          "gene": "MAF",
+          "lfc": 2.21,
+          "pct1": 0.489,
+          "pct2": 0.184
+        },
+        {
+          "gene": "ZBTB32",
+          "lfc": 2.19,
+          "pct1": 0.104,
+          "pct2": 0.034
+        }
+      ]
+    },
+    "Type I IFN monocytes": {
+      "annotation": "transferred label",
+      "n_cells": 4262,
+      "markers": [
+        {
+          "gene": "FCN1",
+          "lfc": 3.96,
+          "pct1": 0.376,
+          "pct2": 0.05
+        },
+        {
+          "gene": "CD300E",
+          "lfc": 3.08,
+          "pct1": 0.15,
+          "pct2": 0.026
+        },
+        {
+          "gene": "S100A8",
+          "lfc": 2.98,
+          "pct1": 0.315,
+          "pct2": 0.079
+        },
+        {
+          "gene": "LILRA5",
+          "lfc": 2.96,
+          "pct1": 0.107,
+          "pct2": 0.02
+        },
+        {
+          "gene": "S100A9",
+          "lfc": 2.76,
+          "pct1": 0.282,
+          "pct2": 0.089
+        },
+        {
+          "gene": "MNDA",
+          "lfc": 2.46,
+          "pct1": 0.146,
+          "pct2": 0.041
+        },
+        {
+          "gene": "LILRB2",
+          "lfc": 2.41,
+          "pct1": 0.12,
+          "pct2": 0.031
+        },
+        {
+          "gene": "SLC11A1",
+          "lfc": 2.27,
+          "pct1": 0.343,
+          "pct2": 0.105
+        },
+        {
+          "gene": "FGL2",
+          "lfc": 2.22,
+          "pct1": 0.326,
+          "pct2": 0.099
+        },
+        {
+          "gene": "CCR2",
+          "lfc": 2.14,
+          "pct1": 0.137,
+          "pct2": 0.043
+        },
+        {
+          "gene": "FGR",
+          "lfc": 2.09,
+          "pct1": 0.262,
+          "pct2": 0.094
+        },
+        {
+          "gene": "VCAN",
+          "lfc": 2.09,
+          "pct1": 0.197,
+          "pct2": 0.072
+        },
+        {
+          "gene": "LST1",
+          "lfc": 2.06,
+          "pct1": 0.278,
+          "pct2": 0.101
+        },
+        {
+          "gene": "CLEC12A",
+          "lfc": 2,
+          "pct1": 0.101,
+          "pct2": 0.035
+        },
+        {
+          "gene": "LILRA1",
+          "lfc": 2,
+          "pct1": 0.139,
+          "pct2": 0.046
+        },
+        {
+          "gene": "CLEC10A",
+          "lfc": 1.99,
+          "pct1": 0.11,
+          "pct2": 0.038
+        },
+        {
+          "gene": "SLC8A1",
+          "lfc": 1.96,
+          "pct1": 0.192,
+          "pct2": 0.074
+        },
+        {
+          "gene": "AIF1",
+          "lfc": 1.85,
+          "pct1": 0.263,
+          "pct2": 0.107
+        },
+        {
+          "gene": "KYNU",
+          "lfc": 1.84,
+          "pct1": 0.148,
+          "pct2": 0.062
+        },
+        {
+          "gene": "ANPEP",
+          "lfc": 1.82,
+          "pct1": 0.147,
+          "pct2": 0.057
+        }
+      ]
+    },
+    "Type I IFN neutrophils": {
+      "annotation": "transferred label",
+      "n_cells": 4930,
+      "markers": [
+        {
+          "gene": "CXCL8",
+          "lfc": 3.72,
+          "pct1": 0.192,
+          "pct2": 0.044
+        },
+        {
+          "gene": "S100A8",
+          "lfc": 2.87,
+          "pct1": 0.243,
+          "pct2": 0.08
+        },
+        {
+          "gene": "S100A9",
+          "lfc": 2.42,
+          "pct1": 0.208,
+          "pct2": 0.091
+        },
+        {
+          "gene": "G0S2",
+          "lfc": 2.23,
+          "pct1": 0.159,
+          "pct2": 0.072
+        },
+        {
+          "gene": "CSF3R",
+          "lfc": 2,
+          "pct1": 0.205,
+          "pct2": 0.108
+        },
+        {
+          "gene": "SLC11A1",
+          "lfc": 1.62,
+          "pct1": 0.217,
+          "pct2": 0.107
+        },
+        {
+          "gene": "CCL3",
+          "lfc": 1.62,
+          "pct1": 0.156,
+          "pct2": 0.083
+        },
+        {
+          "gene": "FCN1",
+          "lfc": 1.46,
+          "pct1": 0.115,
+          "pct2": 0.055
+        },
+        {
+          "gene": "PLEK",
+          "lfc": 1.41,
+          "pct1": 0.157,
+          "pct2": 0.103
+        },
+        {
+          "gene": "NCF2",
+          "lfc": 1.32,
+          "pct1": 0.148,
+          "pct2": 0.095
+        },
+        {
+          "gene": "ACSL1",
+          "lfc": 1.26,
+          "pct1": 0.152,
+          "pct2": 0.107
+        },
+        {
+          "gene": "FCGR2A",
+          "lfc": 1.19,
+          "pct1": 0.119,
+          "pct2": 0.082
+        },
+        {
+          "gene": "CCL4",
+          "lfc": 1.17,
+          "pct1": 0.135,
+          "pct2": 0.09
+        },
+        {
+          "gene": "FGR",
+          "lfc": 1.15,
+          "pct1": 0.136,
+          "pct2": 0.096
+        },
+        {
+          "gene": "HCK",
+          "lfc": 1.13,
+          "pct1": 0.142,
+          "pct2": 0.098
+        },
+        {
+          "gene": "ITGAX",
+          "lfc": 1.1,
+          "pct1": 0.116,
+          "pct2": 0.082
+        },
+        {
+          "gene": "NFAM1",
+          "lfc": 1.07,
+          "pct1": 0.112,
+          "pct2": 0.081
+        },
+        {
+          "gene": "SPI1",
+          "lfc": 1.03,
+          "pct1": 0.221,
+          "pct2": 0.157
+        },
+        {
+          "gene": "CSF2RA",
+          "lfc": 1.02,
+          "pct1": 0.157,
+          "pct2": 0.108
+        },
+        {
+          "gene": "LST1",
+          "lfc": 1.01,
+          "pct1": 0.143,
+          "pct2": 0.103
+        }
+      ]
+    },
+    "Type II IFN macrophages": {
+      "annotation": "transferred label",
+      "n_cells": 1462,
+      "markers": [
+        {
+          "gene": "CXCL9",
+          "lfc": 3.26,
+          "pct1": 0.672,
+          "pct2": 0.118
+        },
+        {
+          "gene": "CXCL10",
+          "lfc": 3.25,
+          "pct1": 0.302,
+          "pct2": 0.034
+        },
+        {
+          "gene": "NR1H3",
+          "lfc": 2.4,
+          "pct1": 0.446,
+          "pct2": 0.077
+        },
+        {
+          "gene": "PLEK",
+          "lfc": 2.39,
+          "pct1": 0.528,
+          "pct2": 0.101
+        },
+        {
+          "gene": "LILRB4",
+          "lfc": 2.3,
+          "pct1": 0.57,
+          "pct2": 0.105
+        },
+        {
+          "gene": "SLC1A3",
+          "lfc": 2.19,
+          "pct1": 0.555,
+          "pct2": 0.105
+        },
+        {
+          "gene": "CYBB",
+          "lfc": 2.17,
+          "pct1": 0.646,
+          "pct2": 0.124
+        },
+        {
+          "gene": "ITGAX",
+          "lfc": 2.1,
+          "pct1": 0.436,
+          "pct2": 0.08
+        },
+        {
+          "gene": "IL18",
+          "lfc": 2.08,
+          "pct1": 0.161,
+          "pct2": 0.027
+        },
+        {
+          "gene": "PLA2G7",
+          "lfc": 2.06,
+          "pct1": 0.417,
+          "pct2": 0.079
+        },
+        {
+          "gene": "LYZ",
+          "lfc": 2.04,
+          "pct1": 0.995,
+          "pct2": 0.455
+        },
+        {
+          "gene": "CALHM6",
+          "lfc": 2.01,
+          "pct1": 0.311,
+          "pct2": 0.052
+        },
+        {
+          "gene": "CSF2RA",
+          "lfc": 1.99,
+          "pct1": 0.551,
+          "pct2": 0.106
+        },
+        {
+          "gene": "CLEC4E",
+          "lfc": 1.97,
+          "pct1": 0.254,
+          "pct2": 0.043
+        },
+        {
+          "gene": "KCNMA1",
+          "lfc": 1.97,
+          "pct1": 0.635,
+          "pct2": 0.138
+        },
+        {
+          "gene": "KYNU",
+          "lfc": 1.95,
+          "pct1": 0.306,
+          "pct2": 0.062
+        },
+        {
+          "gene": "ANKRD22",
+          "lfc": 1.92,
+          "pct1": 0.252,
+          "pct2": 0.044
+        },
+        {
+          "gene": "SLC2A6",
+          "lfc": 1.91,
+          "pct1": 0.248,
+          "pct2": 0.043
+        },
+        {
+          "gene": "C1QC",
+          "lfc": 1.87,
+          "pct1": 0.841,
+          "pct2": 0.277
+        },
+        {
+          "gene": "FPR3",
+          "lfc": 1.86,
+          "pct1": 0.378,
+          "pct2": 0.076
+        }
+      ]
+    },
+    "Unresolved fibroblast (no distinct markers)": {
+      "annotation": "transferred label",
+      "n_cells": 315,
+      "markers": [
+        {
+          "gene": "GREM1",
+          "lfc": 2.6,
+          "pct1": 0.105,
+          "pct2": 0.049
+        },
+        {
+          "gene": "TNC",
+          "lfc": 2.35,
+          "pct1": 0.111,
+          "pct2": 0.068
+        },
+        {
+          "gene": "CCL19",
+          "lfc": 2.25,
+          "pct1": 0.203,
+          "pct2": 0.12
+        },
+        {
+          "gene": "VEGFA",
+          "lfc": 2.09,
+          "pct1": 0.321,
+          "pct2": 0.207
+        },
+        {
+          "gene": "SERPINE1",
+          "lfc": 1.83,
+          "pct1": 0.19,
+          "pct2": 0.125
+        },
+        {
+          "gene": "COL6A3",
+          "lfc": 1.83,
+          "pct1": 0.413,
+          "pct2": 0.234
+        },
+        {
+          "gene": "RARRES2",
+          "lfc": 1.62,
+          "pct1": 0.238,
+          "pct2": 0.186
+        },
+        {
+          "gene": "C11orf96",
+          "lfc": 1.62,
+          "pct1": 0.321,
+          "pct2": 0.264
+        },
+        {
+          "gene": "TIMP1",
+          "lfc": 1.54,
+          "pct1": 0.305,
+          "pct2": 0.252
+        },
+        {
+          "gene": "MMP2",
+          "lfc": 1.52,
+          "pct1": 0.381,
+          "pct2": 0.28
+        },
+        {
+          "gene": "MT2A",
+          "lfc": 1.51,
+          "pct1": 0.422,
+          "pct2": 0.37
+        },
+        {
+          "gene": "SOD2",
+          "lfc": 1.5,
+          "pct1": 0.27,
+          "pct2": 0.252
+        },
+        {
+          "gene": "COL6A2",
+          "lfc": 1.45,
+          "pct1": 0.425,
+          "pct2": 0.282
+        },
+        {
+          "gene": "THBS2",
+          "lfc": 1.43,
+          "pct1": 0.21,
+          "pct2": 0.149
+        },
+        {
+          "gene": "POSTN",
+          "lfc": 1.36,
+          "pct1": 0.371,
+          "pct2": 0.247
+        },
+        {
+          "gene": "CCDC80",
+          "lfc": 1.35,
+          "pct1": 0.229,
+          "pct2": 0.171
+        },
+        {
+          "gene": "THBS1",
+          "lfc": 1.29,
+          "pct1": 0.263,
+          "pct2": 0.219
+        },
+        {
+          "gene": "C1S",
+          "lfc": 1.29,
+          "pct1": 0.33,
+          "pct2": 0.285
+        },
+        {
+          "gene": "FN1",
+          "lfc": 1.25,
+          "pct1": 0.356,
+          "pct2": 0.278
+        },
+        {
+          "gene": "FSTL1",
+          "lfc": 1.19,
+          "pct1": 0.241,
+          "pct2": 0.201
+        }
+      ]
+    },
+    "Venous EC, pulmonary (ACKR1+, NF-kB/IL6 activated)": {
+      "annotation": "transferred label",
+      "n_cells": 1720,
+      "markers": [
+        {
+          "gene": "ACKR1",
+          "lfc": 4.69,
+          "pct1": 0.583,
+          "pct2": 0.04
+        },
+        {
+          "gene": "RAMP3",
+          "lfc": 4.23,
+          "pct1": 0.614,
+          "pct2": 0.059
+        },
+        {
+          "gene": "VWF",
+          "lfc": 3.91,
+          "pct1": 0.688,
+          "pct2": 0.077
+        },
+        {
+          "gene": "SELP",
+          "lfc": 3.63,
+          "pct1": 0.267,
+          "pct2": 0.032
+        },
+        {
+          "gene": "ADAMTS9",
+          "lfc": 3.41,
+          "pct1": 0.369,
+          "pct2": 0.062
+        },
+        {
+          "gene": "ADGRG6",
+          "lfc": 3.36,
+          "pct1": 0.215,
+          "pct2": 0.034
+        },
+        {
+          "gene": "CPE",
+          "lfc": 3.36,
+          "pct1": 0.141,
+          "pct2": 0.023
+        },
+        {
+          "gene": "CCL14",
+          "lfc": 3.25,
+          "pct1": 0.172,
+          "pct2": 0.024
+        },
+        {
+          "gene": "NOS3",
+          "lfc": 3.19,
+          "pct1": 0.308,
+          "pct2": 0.057
+        },
+        {
+          "gene": "LYVE1",
+          "lfc": 3.19,
+          "pct1": 0.228,
+          "pct2": 0.04
+        },
+        {
+          "gene": "MMRN1",
+          "lfc": 3.17,
+          "pct1": 0.215,
+          "pct2": 0.038
+        },
+        {
+          "gene": "CALCRL",
+          "lfc": 3.11,
+          "pct1": 0.263,
+          "pct2": 0.042
+        },
+        {
+          "gene": "TSPAN7",
+          "lfc": 3.06,
+          "pct1": 0.169,
+          "pct2": 0.029
+        },
+        {
+          "gene": "THBD",
+          "lfc": 3.03,
+          "pct1": 0.341,
+          "pct2": 0.07
+        },
+        {
+          "gene": "TEK",
+          "lfc": 3.03,
+          "pct1": 0.13,
+          "pct2": 0.021
+        },
+        {
+          "gene": "NPDC1",
+          "lfc": 2.96,
+          "pct1": 0.408,
+          "pct2": 0.081
+        },
+        {
+          "gene": "PLA1A",
+          "lfc": 2.96,
+          "pct1": 0.219,
+          "pct2": 0.047
+        },
+        {
+          "gene": "PCDH17",
+          "lfc": 2.95,
+          "pct1": 0.243,
+          "pct2": 0.045
+        },
+        {
+          "gene": "LIFR",
+          "lfc": 2.86,
+          "pct1": 0.178,
+          "pct2": 0.037
+        },
+        {
+          "gene": "MMRN2",
+          "lfc": 2.85,
+          "pct1": 0.261,
+          "pct2": 0.05
+        }
+      ]
+    },
+    "Venous EC, systemic/bronchial (ACKR1+/COL15A1+)": {
+      "annotation": "transferred label",
+      "n_cells": 2831,
+      "markers": [
+        {
+          "gene": "ACKR1",
+          "lfc": 4.68,
+          "pct1": 0.569,
+          "pct2": 0.037
+        },
+        {
+          "gene": "VWF",
+          "lfc": 4.08,
+          "pct1": 0.702,
+          "pct2": 0.073
+        },
+        {
+          "gene": "RAMP3",
+          "lfc": 3.71,
+          "pct1": 0.519,
+          "pct2": 0.058
+        },
+        {
+          "gene": "SELP",
+          "lfc": 3.37,
+          "pct1": 0.265,
+          "pct2": 0.031
+        },
+        {
+          "gene": "CCL14",
+          "lfc": 3.34,
+          "pct1": 0.2,
+          "pct2": 0.023
+        },
+        {
+          "gene": "MMRN1",
+          "lfc": 3.29,
+          "pct1": 0.265,
+          "pct2": 0.036
+        },
+        {
+          "gene": "TSPAN7",
+          "lfc": 3.18,
+          "pct1": 0.206,
+          "pct2": 0.028
+        },
+        {
+          "gene": "PLVAP",
+          "lfc": 3.12,
+          "pct1": 0.47,
+          "pct2": 0.072
+        },
+        {
+          "gene": "ADAMTS9",
+          "lfc": 2.98,
+          "pct1": 0.355,
+          "pct2": 0.06
+        },
+        {
+          "gene": "CALCRL",
+          "lfc": 2.83,
+          "pct1": 0.247,
+          "pct2": 0.041
+        },
+        {
+          "gene": "PCDH17",
+          "lfc": 2.82,
+          "pct1": 0.262,
+          "pct2": 0.043
+        },
+        {
+          "gene": "DIPK2B",
+          "lfc": 2.81,
+          "pct1": 0.185,
+          "pct2": 0.028
+        },
+        {
+          "gene": "CLEC14A",
+          "lfc": 2.79,
+          "pct1": 0.314,
+          "pct2": 0.053
+        },
+        {
+          "gene": "NPDC1",
+          "lfc": 2.79,
+          "pct1": 0.427,
+          "pct2": 0.079
+        },
+        {
+          "gene": "TM4SF1",
+          "lfc": 2.69,
+          "pct1": 0.499,
+          "pct2": 0.117
+        },
+        {
+          "gene": "MMRN2",
+          "lfc": 2.67,
+          "pct1": 0.259,
+          "pct2": 0.049
+        },
+        {
+          "gene": "LDB2",
+          "lfc": 2.66,
+          "pct1": 0.437,
+          "pct2": 0.084
+        },
+        {
+          "gene": "TEK",
+          "lfc": 2.66,
+          "pct1": 0.122,
+          "pct2": 0.021
+        },
+        {
+          "gene": "PECAM1",
+          "lfc": 2.66,
+          "pct1": 0.566,
+          "pct2": 0.135
+        },
+        {
+          "gene": "RGS5",
+          "lfc": 2.62,
+          "pct1": 0.413,
+          "pct2": 0.079
+        }
+      ]
+    },
+    "ambiguous: Plasma cell (IGHG1+, low-RNA)": {
+      "annotation": "transferred label",
+      "n_cells": 5516,
+      "markers": [
+        {
+          "gene": "IGKC",
+          "lfc": 3.31,
+          "pct1": 0.62,
+          "pct2": 0.375
+        },
+        {
+          "gene": "IGHA1",
+          "lfc": 3.27,
+          "pct1": 0.212,
+          "pct2": 0.114
+        },
+        {
+          "gene": "IGHG1/2",
+          "lfc": 3.25,
+          "pct1": 0.601,
+          "pct2": 0.362
+        },
+        {
+          "gene": "IGLC1/2",
+          "lfc": 3.25,
+          "pct1": 0.368,
+          "pct2": 0.178
+        },
+        {
+          "gene": "IGLL5",
+          "lfc": 3.23,
+          "pct1": 0.376,
+          "pct2": 0.18
+        },
+        {
+          "gene": "IGLL1",
+          "lfc": 2.93,
+          "pct1": 0.367,
+          "pct2": 0.192
+        },
+        {
+          "gene": "IGHM",
+          "lfc": 2.87,
+          "pct1": 0.197,
+          "pct2": 0.127
+        },
+        {
+          "gene": "JCHAIN",
+          "lfc": 2.67,
+          "pct1": 0.324,
+          "pct2": 0.107
+        },
+        {
+          "gene": "CTF1",
+          "lfc": 2.48,
+          "pct1": 0.115,
+          "pct2": 0.065
+        },
+        {
+          "gene": "MZB1",
+          "lfc": 2.4,
+          "pct1": 0.181,
+          "pct2": 0.085
+        },
+        {
+          "gene": "PIM2",
+          "lfc": 2.21,
+          "pct1": 0.287,
+          "pct2": 0.153
+        },
+        {
+          "gene": "DERL3",
+          "lfc": 2.16,
+          "pct1": 0.134,
+          "pct2": 0.088
+        },
+        {
+          "gene": "GCDH",
+          "lfc": 1.97,
+          "pct1": 0.131,
+          "pct2": 0.093
+        },
+        {
+          "gene": "XBP1",
+          "lfc": 1.91,
+          "pct1": 0.18,
+          "pct2": 0.149
+        },
+        {
+          "gene": "TP53INP1",
+          "lfc": 1.79,
+          "pct1": 0.117,
+          "pct2": 0.097
+        }
+      ]
+    },
+    "cDC1": {
+      "annotation": "transferred label",
+      "n_cells": 4240,
+      "markers": [
+        {
+          "gene": "XCR1",
+          "lfc": 3.91,
+          "pct1": 0.242,
+          "pct2": 0.023
+        },
+        {
+          "gene": "IRF8",
+          "lfc": 3.34,
+          "pct1": 0.568,
+          "pct2": 0.14
+        },
+        {
+          "gene": "CLEC9A",
+          "lfc": 3.08,
+          "pct1": 0.179,
+          "pct2": 0.026
+        },
+        {
+          "gene": "CPVL",
+          "lfc": 3.06,
+          "pct1": 0.484,
+          "pct2": 0.104
+        },
+        {
+          "gene": "ANPEP",
+          "lfc": 2.71,
+          "pct1": 0.27,
+          "pct2": 0.055
+        },
+        {
+          "gene": "BATF3",
+          "lfc": 2.66,
+          "pct1": 0.204,
+          "pct2": 0.038
+        },
+        {
+          "gene": "GNAO1",
+          "lfc": 2.62,
+          "pct1": 0.149,
+          "pct2": 0.025
+        },
+        {
+          "gene": "IDO1",
+          "lfc": 2.59,
+          "pct1": 0.238,
+          "pct2": 0.045
+        },
+        {
+          "gene": "CST3",
+          "lfc": 2.55,
+          "pct1": 0.629,
+          "pct2": 0.279
+        },
+        {
+          "gene": "VAC14",
+          "lfc": 2.26,
+          "pct1": 0.26,
+          "pct2": 0.069
+        },
+        {
+          "gene": "ID2",
+          "lfc": 2.24,
+          "pct1": 0.348,
+          "pct2": 0.104
+        },
+        {
+          "gene": "CPNE3",
+          "lfc": 2.23,
+          "pct1": 0.195,
+          "pct2": 0.052
+        },
+        {
+          "gene": "LGALS2",
+          "lfc": 2.18,
+          "pct1": 0.217,
+          "pct2": 0.054
+        },
+        {
+          "gene": "HDAC9",
+          "lfc": 2.11,
+          "pct1": 0.115,
+          "pct2": 0.03
+        },
+        {
+          "gene": "FGL2",
+          "lfc": 2.09,
+          "pct1": 0.345,
+          "pct2": 0.099
+        },
+        {
+          "gene": "NET1",
+          "lfc": 1.87,
+          "pct1": 0.118,
+          "pct2": 0.035
+        },
+        {
+          "gene": "BCL6",
+          "lfc": 1.86,
+          "pct1": 0.223,
+          "pct2": 0.076
+        },
+        {
+          "gene": "CCND1",
+          "lfc": 1.85,
+          "pct1": 0.206,
+          "pct2": 0.067
+        },
+        {
+          "gene": "SHTN1",
+          "lfc": 1.8,
+          "pct1": 0.198,
+          "pct2": 0.066
+        },
+        {
+          "gene": "CIITA",
+          "lfc": 1.74,
+          "pct1": 0.409,
+          "pct2": 0.162
+        }
+      ]
+    },
+    "cDC2": {
+      "annotation": "transferred label",
+      "n_cells": 3123,
+      "markers": [
+        {
+          "gene": "S100B",
+          "lfc": 3,
+          "pct1": 0.101,
+          "pct2": 0.021
+        },
+        {
+          "gene": "CLEC10A",
+          "lfc": 2.83,
+          "pct1": 0.208,
+          "pct2": 0.037
+        },
+        {
+          "gene": "CD1C",
+          "lfc": 2.64,
+          "pct1": 0.107,
+          "pct2": 0.018
+        },
+        {
+          "gene": "CSF2RA",
+          "lfc": 2.22,
+          "pct1": 0.386,
+          "pct2": 0.105
+        },
+        {
+          "gene": "ITGAX",
+          "lfc": 2.16,
+          "pct1": 0.288,
+          "pct2": 0.08
+        },
+        {
+          "gene": "PLD4",
+          "lfc": 2,
+          "pct1": 0.104,
+          "pct2": 0.028
+        },
+        {
+          "gene": "RTN1",
+          "lfc": 2,
+          "pct1": 0.159,
+          "pct2": 0.046
+        },
+        {
+          "gene": "LST1",
+          "lfc": 1.96,
+          "pct1": 0.321,
+          "pct2": 0.101
+        },
+        {
+          "gene": "FCN1",
+          "lfc": 1.93,
+          "pct1": 0.163,
+          "pct2": 0.055
+        },
+        {
+          "gene": "CIITA",
+          "lfc": 1.92,
+          "pct1": 0.465,
+          "pct2": 0.162
+        },
+        {
+          "gene": "CXCL9",
+          "lfc": 1.82,
+          "pct1": 0.285,
+          "pct2": 0.12
+        },
+        {
+          "gene": "LGALS2",
+          "lfc": 1.8,
+          "pct1": 0.184,
+          "pct2": 0.056
+        },
+        {
+          "gene": "SPI1",
+          "lfc": 1.75,
+          "pct1": 0.424,
+          "pct2": 0.155
+        },
+        {
+          "gene": "FGL2",
+          "lfc": 1.74,
+          "pct1": 0.298,
+          "pct2": 0.101
+        },
+        {
+          "gene": "CSF1R",
+          "lfc": 1.73,
+          "pct1": 0.18,
+          "pct2": 0.059
+        },
+        {
+          "gene": "SLC8A1",
+          "lfc": 1.73,
+          "pct1": 0.218,
+          "pct2": 0.074
+        },
+        {
+          "gene": "FPR3",
+          "lfc": 1.72,
+          "pct1": 0.212,
+          "pct2": 0.076
+        },
+        {
+          "gene": "IDO1",
+          "lfc": 1.71,
+          "pct1": 0.139,
+          "pct2": 0.048
+        },
+        {
+          "gene": "FGR",
+          "lfc": 1.7,
+          "pct1": 0.273,
+          "pct2": 0.094
+        },
+        {
+          "gene": "JAML",
+          "lfc": 1.67,
+          "pct1": 0.24,
+          "pct2": 0.085
+        }
+      ]
+    },
+    "early-response macrophages": {
+      "annotation": "transferred label",
+      "n_cells": 6758,
+      "markers": [
+        {
+          "gene": "MS4A7",
+          "lfc": 2.78,
+          "pct1": 0.615,
+          "pct2": 0.1
+        },
+        {
+          "gene": "C5AR1",
+          "lfc": 2.75,
+          "pct1": 0.477,
+          "pct2": 0.076
+        },
+        {
+          "gene": "ATP1B3",
+          "lfc": 2.57,
+          "pct1": 0.633,
+          "pct2": 0.153
+        },
+        {
+          "gene": "F13A1",
+          "lfc": 2.47,
+          "pct1": 0.181,
+          "pct2": 0.025
+        },
+        {
+          "gene": "CD163",
+          "lfc": 2.46,
+          "pct1": 0.425,
+          "pct2": 0.073
+        },
+        {
+          "gene": "STAB1",
+          "lfc": 2.42,
+          "pct1": 0.476,
+          "pct2": 0.087
+        },
+        {
+          "gene": "TFRC",
+          "lfc": 2.42,
+          "pct1": 0.524,
+          "pct2": 0.121
+        },
+        {
+          "gene": "KCNMA1",
+          "lfc": 2.27,
+          "pct1": 0.591,
+          "pct2": 0.131
+        },
+        {
+          "gene": "MS4A6A",
+          "lfc": 2.26,
+          "pct1": 0.503,
+          "pct2": 0.101
+        },
+        {
+          "gene": "OLR1",
+          "lfc": 2.17,
+          "pct1": 0.287,
+          "pct2": 0.071
+        },
+        {
+          "gene": "C1QC",
+          "lfc": 2.17,
+          "pct1": 0.819,
+          "pct2": 0.268
+        },
+        {
+          "gene": "FGL2",
+          "lfc": 2.17,
+          "pct1": 0.454,
+          "pct2": 0.095
+        },
+        {
+          "gene": "CHMP1B",
+          "lfc": 2.16,
+          "pct1": 0.406,
+          "pct2": 0.101
+        },
+        {
+          "gene": "SIGLEC1",
+          "lfc": 2.15,
+          "pct1": 0.187,
+          "pct2": 0.034
+        },
+        {
+          "gene": "SLCO2B1",
+          "lfc": 2.15,
+          "pct1": 0.491,
+          "pct2": 0.111
+        },
+        {
+          "gene": "MRC1",
+          "lfc": 2.13,
+          "pct1": 0.258,
+          "pct2": 0.053
+        },
+        {
+          "gene": "CIITA",
+          "lfc": 2.11,
+          "pct1": 0.631,
+          "pct2": 0.155
+        },
+        {
+          "gene": "MSR1",
+          "lfc": 2.1,
+          "pct1": 0.509,
+          "pct2": 0.113
+        },
+        {
+          "gene": "RGS2",
+          "lfc": 2.1,
+          "pct1": 0.65,
+          "pct2": 0.167
+        },
+        {
+          "gene": "TGFBI",
+          "lfc": 2.1,
+          "pct1": 0.357,
+          "pct2": 0.077
+        }
+      ]
+    },
+    "hypoxic SPP1+ macrophages": {
+      "annotation": "transferred label",
+      "n_cells": 8113,
+      "markers": [
+        {
+          "gene": "SPP1",
+          "lfc": 5.41,
+          "pct1": 0.931,
+          "pct2": 0.082
+        },
+        {
+          "gene": "MMP12",
+          "lfc": 3.61,
+          "pct1": 0.262,
+          "pct2": 0.039
+        },
+        {
+          "gene": "HK2",
+          "lfc": 3.59,
+          "pct1": 0.255,
+          "pct2": 0.037
+        },
+        {
+          "gene": "CLEC5A",
+          "lfc": 3.38,
+          "pct1": 0.159,
+          "pct2": 0.021
+        },
+        {
+          "gene": "SLC11A1",
+          "lfc": 3.22,
+          "pct1": 0.492,
+          "pct2": 0.101
+        },
+        {
+          "gene": "CXCL8",
+          "lfc": 3.09,
+          "pct1": 0.242,
+          "pct2": 0.043
+        },
+        {
+          "gene": "MARCO",
+          "lfc": 3.01,
+          "pct1": 0.516,
+          "pct2": 0.108
+        },
+        {
+          "gene": "MMP9",
+          "lfc": 2.85,
+          "pct1": 0.526,
+          "pct2": 0.102
+        },
+        {
+          "gene": "FCGR2B",
+          "lfc": 2.82,
+          "pct1": 0.234,
+          "pct2": 0.047
+        },
+        {
+          "gene": "CHI3L1",
+          "lfc": 2.8,
+          "pct1": 0.565,
+          "pct2": 0.151
+        },
+        {
+          "gene": "FBP1",
+          "lfc": 2.79,
+          "pct1": 0.401,
+          "pct2": 0.098
+        },
+        {
+          "gene": "ENO2",
+          "lfc": 2.61,
+          "pct1": 0.274,
+          "pct2": 0.067
+        },
+        {
+          "gene": "NCF2",
+          "lfc": 2.55,
+          "pct1": 0.34,
+          "pct2": 0.09
+        },
+        {
+          "gene": "EGLN3",
+          "lfc": 2.42,
+          "pct1": 0.184,
+          "pct2": 0.047
+        },
+        {
+          "gene": "ADM",
+          "lfc": 2.42,
+          "pct1": 0.192,
+          "pct2": 0.053
+        },
+        {
+          "gene": "SLC2A1",
+          "lfc": 2.37,
+          "pct1": 0.174,
+          "pct2": 0.046
+        },
+        {
+          "gene": "LILRB4",
+          "lfc": 2.35,
+          "pct1": 0.344,
+          "pct2": 0.102
+        },
+        {
+          "gene": "CSTB",
+          "lfc": 2.32,
+          "pct1": 0.56,
+          "pct2": 0.202
+        },
+        {
+          "gene": "SLC2A5",
+          "lfc": 2.29,
+          "pct1": 0.158,
+          "pct2": 0.048
+        },
+        {
+          "gene": "ERO1A",
+          "lfc": 2.27,
+          "pct1": 0.171,
+          "pct2": 0.049
+        }
+      ]
+    },
+    "pDC": {
+      "annotation": "transferred label",
+      "n_cells": 610,
+      "markers": [
+        {
+          "gene": "GZMB",
+          "lfc": 5.17,
+          "pct1": 0.434,
+          "pct2": 0.018
+        },
+        {
+          "gene": "TCL1A",
+          "lfc": 4.94,
+          "pct1": 0.539,
+          "pct2": 0.039
+        },
+        {
+          "gene": "CLEC4C",
+          "lfc": 4.3,
+          "pct1": 0.338,
+          "pct2": 0.021
+        },
+        {
+          "gene": "PLD4",
+          "lfc": 4.15,
+          "pct1": 0.38,
+          "pct2": 0.028
+        },
+        {
+          "gene": "IRF7",
+          "lfc": 3.92,
+          "pct1": 0.495,
+          "pct2": 0.06
+        },
+        {
+          "gene": "IRF4",
+          "lfc": 3.78,
+          "pct1": 0.364,
+          "pct2": 0.035
+        },
+        {
+          "gene": "IRF8",
+          "lfc": 3.77,
+          "pct1": 0.759,
+          "pct2": 0.147
+        },
+        {
+          "gene": "BCL11A",
+          "lfc": 3.42,
+          "pct1": 0.379,
+          "pct2": 0.04
+        },
+        {
+          "gene": "IL3RA",
+          "lfc": 3.24,
+          "pct1": 0.311,
+          "pct2": 0.043
+        },
+        {
+          "gene": "PTPRS",
+          "lfc": 3.2,
+          "pct1": 0.492,
+          "pct2": 0.087
+        },
+        {
+          "gene": "KRT5",
+          "lfc": 3.19,
+          "pct1": 0.169,
+          "pct2": 0.022
+        },
+        {
+          "gene": "PLAC8",
+          "lfc": 3.05,
+          "pct1": 0.511,
+          "pct2": 0.076
+        },
+        {
+          "gene": "SLC12A3",
+          "lfc": 2.99,
+          "pct1": 0.151,
+          "pct2": 0.02
+        },
+        {
+          "gene": "LILRA4",
+          "lfc": 2.97,
+          "pct1": 0.134,
+          "pct2": 0.017
+        },
+        {
+          "gene": "SPIB",
+          "lfc": 2.94,
+          "pct1": 0.457,
+          "pct2": 0.072
+        },
+        {
+          "gene": "RUNX2",
+          "lfc": 2.91,
+          "pct1": 0.389,
+          "pct2": 0.059
+        },
+        {
+          "gene": "UGCG",
+          "lfc": 2.89,
+          "pct1": 0.344,
+          "pct2": 0.062
+        },
+        {
+          "gene": "SCAMP5",
+          "lfc": 2.86,
+          "pct1": 0.246,
+          "pct2": 0.036
+        },
+        {
+          "gene": "H2BC5",
+          "lfc": 2.55,
+          "pct1": 0.754,
+          "pct2": 0.31
+        },
+        {
+          "gene": "RASD1",
+          "lfc": 2.49,
+          "pct1": 0.221,
+          "pct2": 0.053
+        }
+      ]
+    }
+  }
+}

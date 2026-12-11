@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PTB 24.3 CosMx 6K -- AtoMx re-segmentation (v14) vs July segmentation (v10)</title>
+<style>:root{color-scheme:light dark}
+body{font-family:system-ui,-apple-system,sans-serif;margin:40px 16px;max-width:960px;background:Canvas;color:CanvasText}
+h1{font-weight:600;margin-bottom:4px}.sub{opacity:.7;margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:24px}
+.card{display:block;padding:18px;border:1px solid GrayText;border-radius:10px;text-decoration:none;color:inherit}
+.card:hover{border-color:LinkText}.card h2{margin:0 0 8px;font-size:1.05rem}.card p{margin:0;opacity:.75;font-size:.9rem}
+.note{margin-top:32px;padding:14px 18px;border-left:3px solid GrayText;line-height:1.55;font-size:.92rem}</style></head>
+<body><h1>PTB 24.3 CosMx 6K -- AtoMx re-segmentation (v14) vs July segmentation (v10)</h1>
+<p class="sub">2 sample(s), 928,631 cells in total. Open one sample; each is its own coordinate frame.</p>
+<div class="grid">
+<a class="card" href="ptb243_v10/index.html"><h2>PTB 24.3 - July segmentation (v10, A01 input)</h2><p>436,571 cells &middot; 3 layers &middot; 300 genes &middot; 5 protein channels &middot; outlines</p></a>
+<a class="card" href="ptb243_v14/index.html"><h2>PTB 24.3 - new segmentation (v14, 2026-12-07)</h2><p>492,060 cells &middot; 3 layers &middot; 300 genes &middot; 5 protein channels &middot; outlines</p></a>
+</div>
+<div class="note">Two pages, two segmentations of the SAME PTB 24.3 slide: the AtoMx re-segmentation of 2026-12-07 (v14) and the July segmentation used by A01 (v10), so the cell total above counts the slide twice. Each was annotated separately (its own HVGs, anchors and k.weight vote) by the same code, reference (202610 combined PTB snRNA: 10 major types, then 60 subtypes within lineage) and QC floor (nCount >= 100). A difference between the pages is what re-annotating on v14 gives, not segmentation alone. More cells under v14 is not by itself more real cells: over-splitting would also raise counts. Labels are transfers, not ground truth.</div>
+</body></html>
